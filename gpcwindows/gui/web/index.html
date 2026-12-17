@@ -1,0 +1,22 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>GPCWindows editor</title>
+<link rel="stylesheet" href="monaco/editor.css">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: transparent; }
+  #editor { position: absolute; inset: 0; }
+</style>
+</head>
+<body>
+<div id="editor"></div>
+<script>
+  // Workers come from our own zl:// scheme, so they are same-origin (D-028).
+  self.MonacoEnvironment = { getWorkerUrl: () => 'zl://app/monaco/editor.worker.js' };
+</script>
+<script src="monaco/editor.js"></script>
+<script src="qwebchannel.js"></script>
+<script src="gpc.js"></script>
+</body>
+</html>

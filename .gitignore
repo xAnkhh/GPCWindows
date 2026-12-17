@@ -1,0 +1,16 @@
+/build/
+/dist/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+*.tmp
+.env
+.env.*
+.vscode/
+.idea/
+/NOTES.md
+/CLAUDE.md
+/packaging/windows/prereq/

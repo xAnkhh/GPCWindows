@@ -1,0 +1,560 @@
+{
+ "GPC1000": {
+  "severity": "Warning"
+ },
+ "GPC1001": {
+  "severity": "Warning"
+ },
+ "GPC1002": {
+  "severity": "Warning"
+ },
+ "GPC1003": {
+  "severity": "Warning"
+ },
+ "GPC1004": {
+  "severity": "Warning"
+ },
+ "GPC1006": {
+  "severity": "Warning"
+ },
+ "GPC1007": {
+  "severity": "Warning"
+ },
+ "GPC1100": {
+  "severity": "Error"
+ },
+ "GPC1102": {
+  "severity": "Error"
+ },
+ "GPC1103": {
+  "severity": "Error"
+ },
+ "GPC1104": {
+  "severity": "Error"
+ },
+ "GPC1105": {
+  "severity": "Error"
+ },
+ "GPC1106": {
+  "severity": "Error"
+ },
+ "GPC1107": {
+  "severity": "Error"
+ },
+ "GPC1108": {
+  "severity": "Error"
+ },
+ "GPC1109": {
+  "severity": "Error"
+ },
+ "GPC1110": {
+  "severity": "Error"
+ },
+ "GPC1111": {
+  "severity": "Error"
+ },
+ "GPC1112": {
+  "severity": "Error"
+ },
+ "GPC1113": {
+  "severity": "Error"
+ },
+ "GPC1114": {
+  "severity": "Error"
+ },
+ "GPC1115": {
+  "severity": "Error"
+ },
+ "GPC2100": {
+  "severity": "Error"
+ },
+ "GPC2101": {
+  "severity": "Error"
+ },
+ "GPC2102": {
+  "severity": "Error"
+ },
+ "GPC2103": {
+  "severity": "Error"
+ },
+ "GPC2104": {
+  "severity": "Error"
+ },
+ "GPC2105": {
+  "severity": "Error"
+ },
+ "GPC2106": {
+  "severity": "Error"
+ },
+ "GPC2108": {
+  "severity": "Error"
+ },
+ "GPC2109": {
+  "severity": "Error"
+ },
+ "GPC2110": {
+  "severity": "Error"
+ },
+ "GPC2111": {
+  "severity": "Error"
+ },
+ "GPC2112": {
+  "severity": "Error"
+ },
+ "GPC2113": {
+  "severity": "Error"
+ },
+ "GPC2114": {
+  "severity": "Error"
+ },
+ "GPC2115": {
+  "severity": "Error"
+ },
+ "GPC2116": {
+  "severity": "Error"
+ },
+ "GPC2117": {
+  "severity": "Error"
+ },
+ "GPC2120": {
+  "severity": "Error"
+ },
+ "GPC2130": {
+  "severity": "Error"
+ },
+ "GPC2131": {
+  "severity": "Error"
+ },
+ "GPC2140": {
+  "severity": "Error"
+ },
+ "GPC2141": {
+  "severity": "Error"
+ },
+ "GPC2150": {
+  "severity": "Error"
+ },
+ "GPC2180": {
+  "severity": "Error"
+ },
+ "GPC2181": {
+  "severity": "Error"
+ },
+ "GPC2200": {
+  "severity": "Error"
+ },
+ "GPC2201": {
+  "severity": "Error"
+ },
+ "GPC2202": {
+  "severity": "Error"
+ },
+ "GPC2212": {
+  "severity": "Error"
+ },
+ "GPC2232": {
+  "severity": "Error"
+ },
+ "GPC2240": {
+  "severity": "Error"
+ },
+ "GPC2241": {
+  "severity": "Error"
+ },
+ "GPC2250": {
+  "severity": "Error"
+ },
+ "GPC2251": {
+  "severity": "Error"
+ },
+ "GPC2252": {
+  "severity": "Error"
+ },
+ "GPC2254": {
+  "severity": "Error"
+ },
+ "GPC2255": {
+  "severity": "Error"
+ },
+ "GPC3000": {
+  "severity": "Warning"
+ },
+ "GPC3001": {
+  "severity": "Warning"
+ },
+ "GPC3002": {
+  "severity": "Warning"
+ },
+ "GPC3003": {
+  "severity": "Warning"
+ },
+ "GPC3004": {
+  "severity": "Warning"
+ },
+ "GPC3005": {
+  "severity": "Warning"
+ },
+ "GPC3006": {
+  "severity": "Warning"
+ },
+ "GPC3007": {
+  "severity": "Warning"
+ },
+ "GPC3008": {
+  "severity": "Warning"
+ },
+ "GPC3009": {
+  "severity": "Warning"
+ },
+ "GPC3010": {
+  "severity": "Warning"
+ },
+ "GPC3011": {
+  "severity": "Warning"
+ },
+ "GPC3012": {
+  "severity": "Warning"
+ },
+ "GPC3013": {
+  "severity": "Warning"
+ },
+ "GPC3014": {
+  "severity": "Warning"
+ },
+ "GPC3015": {
+  "severity": "Warning"
+ },
+ "GPC3016": {
+  "severity": "Warning"
+ },
+ "GPC3017": {
+  "severity": "Warning"
+ },
+ "GPC3018": {
+  "severity": "Warning"
+ },
+ "GPC3019": {
+  "severity": "Warning"
+ },
+ "GPC3020": {
+  "severity": "Warning"
+ },
+ "GPC4000": {
+  "severity": "Error"
+ },
+ "GPC4001": {
+  "severity": "Error"
+ },
+ "GPC4002": {
+  "severity": "Error"
+ },
+ "GPC4003": {
+  "severity": "Error"
+ },
+ "GPC4004": {
+  "severity": "Error"
+ },
+ "GPC4005": {
+  "severity": "Error"
+ },
+ "GPC4006": {
+  "severity": "Error"
+ },
+ "GPC4007": {
+  "severity": "Error"
+ },
+ "GPC4009": {
+  "severity": "Error"
+ },
+ "GPC4010": {
+  "severity": "Error"
+ },
+ "GPC4011": {
+  "severity": "Error"
+ },
+ "GPC4012": {
+  "severity": "Error"
+ },
+ "GPC4013": {
+  "severity": "Error"
+ },
+ "GPC4014": {
+  "severity": "Error"
+ },
+ "GPC4015": {
+  "severity": "Error"
+ },
+ "GPC4016": {
+  "severity": "Error"
+ },
+ "GPC4017": {
+  "severity": "Error"
+ },
+ "GPC4018": {
+  "severity": "Error"
+ },
+ "GPC4019": {
+  "severity": "Error"
+ },
+ "GPC4020": {
+  "severity": "Error"
+ },
+ "GPC4021": {
+  "severity": "Error"
+ },
+ "GPC4022": {
+  "severity": "Error"
+ },
+ "GPC4023": {
+  "severity": "Error"
+ },
+ "GPC4025": {
+  "severity": "Error"
+ },
+ "GPC4026": {
+  "severity": "Error"
+ },
+ "GPC4027": {
+  "severity": "Error"
+ },
+ "GPC4028": {
+  "severity": "Error"
+ },
+ "GPC4029": {
+  "severity": "Error"
+ },
+ "GPC4030": {
+  "severity": "Error"
+ },
+ "GPC4031": {
+  "severity": "Error"
+ },
+ "GPC4032": {
+  "severity": "Error"
+ },
+ "GPC5100": {
+  "severity": "Error"
+ },
+ "GPC5102": {
+  "severity": "Error"
+ },
+ "GPC5103": {
+  "severity": "Error"
+ },
+ "GPC5104": {
+  "severity": "Error"
+ },
+ "GPC5105": {
+  "severity": "Error"
+ },
+ "GPC5106": {
+  "severity": "Error"
+ },
+ "GPC5108": {
+  "severity": "Error"
+ },
+ "GPC5111": {
+  "severity": "Error"
+ },
+ "GPC5112": {
+  "severity": "Error"
+ },
+ "GPC5113": {
+  "severity": "Error"
+ },
+ "GPC5114": {
+  "severity": "Error"
+ },
+ "GPC5116": {
+  "severity": "Error"
+ },
+ "GPC5123": {
+  "severity": "Error"
+ },
+ "GPC5125": {
+  "severity": "Error"
+ },
+ "GPC5126": {
+  "severity": "Error"
+ },
+ "GPC5128": {
+  "severity": "Error"
+ },
+ "GPC5129": {
+  "severity": "Error"
+ },
+ "GPC5130": {
+  "severity": "Error"
+ },
+ "GPC5131": {
+  "severity": "Error"
+ },
+ "GPC5132": {
+  "severity": "Error"
+ },
+ "GPC5133": {
+  "severity": "Error"
+ },
+ "GPC5134": {
+  "severity": "Error"
+ },
+ "GPC5135": {
+  "severity": "Error"
+ },
+ "GPC5136": {
+  "severity": "Error"
+ },
+ "GPC5137": {
+  "severity": "Error"
+ },
+ "GPC5138": {
+  "severity": "Error"
+ },
+ "GPC5139": {
+  "severity": "Error"
+ },
+ "GPC5140": {
+  "severity": "Error"
+ },
+ "GPC5141": {
+  "severity": "Error"
+ },
+ "GPC5142": {
+  "severity": "Error"
+ },
+ "GPC5143": {
+  "severity": "Error"
+ },
+ "GPC5144": {
+  "severity": "Error"
+ },
+ "GPC5145": {
+  "severity": "Error"
+ },
+ "GPC5153": {
+  "severity": "Error"
+ },
+ "GPC5154": {
+  "severity": "Error"
+ },
+ "GPC6010": {
+  "severity": "Warning"
+ },
+ "GPC6011": {
+  "severity": "Warning"
+ },
+ "GPC6012": {
+  "severity": "Warning"
+ },
+ "GPC6014": {
+  "severity": "Warning"
+ },
+ "GPC6015": {
+  "severity": "Warning"
+ },
+ "GPC6016": {
+  "severity": "Warning"
+ },
+ "GPC6017": {
+  "severity": "Warning"
+ },
+ "GPC6018": {
+  "severity": "Warning"
+ },
+ "GPC6019": {
+  "severity": "Warning"
+ },
+ "GPC6020": {
+  "severity": "Warning"
+ },
+ "GPC6021": {
+  "severity": "Warning"
+ },
+ "GPC6022": {
+  "severity": "Warning"
+ },
+ "GPC6023": {
+  "severity": "Warning"
+ },
+ "GPC6024": {
+  "severity": "Warning"
+ },
+ "GPC6026": {
+  "severity": "Warning"
+ },
+ "GPC6027": {
+  "severity": "Warning"
+ },
+ "GPC6028": {
+  "severity": "Warning"
+ },
+ "GPC6029": {
+  "severity": "Warning"
+ },
+ "GPC6030": {
+  "severity": "Warning"
+ },
+ "GPC6031": {
+  "severity": "Warning"
+ },
+ "GPC6032": {
+  "severity": "Warning"
+ },
+ "GPC6033": {
+  "severity": "Warning"
+ },
+ "GPC6034": {
+  "severity": "Warning"
+ },
+ "GPC6035": {
+  "severity": "Warning"
+ },
+ "GPC6036": {
+  "severity": "Warning"
+ },
+ "GPC6037": {
+  "severity": "Warning"
+ },
+ "GPC6038": {
+  "severity": "Warning"
+ },
+ "GPC9000": {
+  "severity": "Warning"
+ },
+ "GPC9001": {
+  "severity": "Warning"
+ },
+ "GPC9002": {
+  "severity": "Warning"
+ },
+ "ZLN2001": {
+  "severity": "Info"
+ },
+ "ZLN2002": {
+  "severity": "Info"
+ },
+ "ZLN3001": {
+  "severity": "Warning"
+ },
+ "ZLN3002": {
+  "severity": "Warning"
+ },
+ "ZLN5001": {
+  "severity": "Error"
+ },
+ "ZLN5002": {
+  "severity": "Error"
+ },
+ "ZLN6001": {
+  "severity": "Warning"
+ },
+ "ZLN6002": {
+  "severity": "Warning"
+ },
+ "ZLN6003": {
+  "severity": "Info"
+ },
+ "ZLN6004": {
+  "severity": "Warning"
+ }
+}

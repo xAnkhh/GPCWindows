@@ -1,0 +1,3451 @@
+{
+ "identifiers": {
+  "DFGT_BRAKE": 12,
+  "DFGT_CIRCLE": 18,
+  "DFGT_CLUTCH": 10,
+  "DFGT_CROSS": 19,
+  "DFGT_DIAL": 26,
+  "DFGT_DIAL_CCW": 24,
+  "DFGT_DIAL_CW": 25,
+  "DFGT_DOWN": 14,
+  "DFGT_DOWN_ARROW": 23,
+  "DFGT_GAS": 9,
+  "DFGT_L2": 7,
+  "DFGT_L3": 8,
+  "DFGT_LEFT": 15,
+  "DFGT_LPADDLE": 6,
+  "DFGT_PS": 0,
+  "DFGT_R2": 4,
+  "DFGT_R3": 5,
+  "DFGT_RIGHT": 16,
+  "DFGT_RPADDLE": 3,
+  "DFGT_SELECT": 1,
+  "DFGT_SHIFT": 21,
+  "DFGT_SQUARE": 20,
+  "DFGT_START": 2,
+  "DFGT_STEERING": 11,
+  "DFGT_TRIANGLE": 17,
+  "DFGT_UP": 13,
+  "DFGT_UP_ARROW": 22,
+  "DFPRO_BRAKE": 12,
+  "DFPRO_CIRCLE": 18,
+  "DFPRO_CLUTCH": 10,
+  "DFPRO_CROSS": 19,
+  "DFPRO_DOWN": 14,
+  "DFPRO_GAS": 9,
+  "DFPRO_L2": 7,
+  "DFPRO_L3": 8,
+  "DFPRO_LEFT": 15,
+  "DFPRO_LPADDLE": 6,
+  "DFPRO_PS": 0,
+  "DFPRO_R2": 4,
+  "DFPRO_R3": 5,
+  "DFPRO_RIGHT": 16,
+  "DFPRO_RPADDLE": 3,
+  "DFPRO_SELECT": 1,
+  "DFPRO_SQUARE": 20,
+  "DFPRO_START": 2,
+  "DFPRO_STEERING": 11,
+  "DFPRO_TRIANGLE": 17,
+  "DFPRO_UP": 13,
+  "DF_BRAKE": 12,
+  "DF_CIRCLE": 18,
+  "DF_CLUTCH": 10,
+  "DF_CROSS": 19,
+  "DF_DOWN": 14,
+  "DF_GAS": 9,
+  "DF_L2": 7,
+  "DF_L3": 8,
+  "DF_LEFT": 15,
+  "DF_LPADDLE": 6,
+  "DF_PS": 0,
+  "DF_R2": 4,
+  "DF_R3": 5,
+  "DF_RIGHT": 16,
+  "DF_RPADDLE": 3,
+  "DF_SELECT": 1,
+  "DF_SQUARE": 20,
+  "DF_START": 2,
+  "DF_STEERING": 11,
+  "DF_TRIANGLE": 17,
+  "DF_UP": 13,
+  "G25_BRAKE": 12,
+  "G25_CIRCLE": 18,
+  "G25_CLUTCH": 10,
+  "G25_CROSS": 19,
+  "G25_DOWN": 14,
+  "G25_GAS": 9,
+  "G25_L2": 7,
+  "G25_L3": 8,
+  "G25_LEFT": 15,
+  "G25_LPADDLE": 6,
+  "G25_PS": 0,
+  "G25_R2": 4,
+  "G25_R3": 5,
+  "G25_RIGHT": 16,
+  "G25_RPADDLE": 3,
+  "G25_SELECT": 1,
+  "G25_SHIFT": 21,
+  "G25_SQUARE": 20,
+  "G25_START": 2,
+  "G25_STEERING": 11,
+  "G25_TRIANGLE": 17,
+  "G25_UP": 13,
+  "G27_BRAKE": 12,
+  "G27_CIRCLE": 18,
+  "G27_CLUTCH": 10,
+  "G27_CROSS": 19,
+  "G27_DOWN": 14,
+  "G27_GAS": 9,
+  "G27_L2": 7,
+  "G27_L3": 8,
+  "G27_L4": 22,
+  "G27_L5": 23,
+  "G27_LEFT": 15,
+  "G27_LPADDLE": 6,
+  "G27_PS": 0,
+  "G27_R2": 4,
+  "G27_R3": 5,
+  "G27_R4": 24,
+  "G27_R5": 25,
+  "G27_RIGHT": 16,
+  "G27_RPADDLE": 3,
+  "G27_SELECT": 1,
+  "G27_SHIFT": 21,
+  "G27_SQUARE": 20,
+  "G27_START": 2,
+  "G27_STEERING": 11,
+  "G27_TRIANGLE": 17,
+  "G27_UP": 13,
+  "G29_BRAKE": 12,
+  "G29_CIRCLE": 18,
+  "G29_CLUTCH": 10,
+  "G29_CROSS": 19,
+  "G29_DIAL": 26,
+  "G29_DIAL_CCW": 24,
+  "G29_DIAL_CW": 25,
+  "G29_DOWN": 14,
+  "G29_DOWN_ARROW": 23,
+  "G29_GAS": 9,
+  "G29_L2": 7,
+  "G29_L3": 8,
+  "G29_LEFT": 15,
+  "G29_LPADDLE": 6,
+  "G29_PS": 0,
+  "G29_R2": 4,
+  "G29_R3": 5,
+  "G29_RIGHT": 16,
+  "G29_RPADDLE": 3,
+  "G29_SELECT": 1,
+  "G29_SHIFT": 21,
+  "G29_SQUARE": 20,
+  "G29_START": 2,
+  "G29_STEERING": 11,
+  "G29_TRIANGLE": 17,
+  "G29_UP": 13,
+  "G29_UP_ARROW": 22,
+  "PS3_ACCX": 21,
+  "PS3_ACCY": 22,
+  "PS3_ACCZ": 23,
+  "PS3_CIRCLE": 18,
+  "PS3_CROSS": 19,
+  "PS3_DOWN": 14,
+  "PS3_GYRO": 24,
+  "PS3_L1": 6,
+  "PS3_L2": 7,
+  "PS3_LEFT": 15,
+  "PS3_LS": 8,
+  "PS3_LX": 11,
+  "PS3_LY": 12,
+  "PS3_PS": 0,
+  "PS3_R1": 3,
+  "PS3_R2": 4,
+  "PS3_R3": 5,
+  "PS3_RIGHT": 16,
+  "PS3_RX": 9,
+  "PS3_RY": 10,
+  "PS3_SELECT": 1,
+  "PS3_SQUARE": 20,
+  "PS3_START": 2,
+  "PS3_TRIANGLE": 17,
+  "PS3_UP": 13,
+  "PS4_ACCX": 21,
+  "PS4_ACCY": 22,
+  "PS4_ACCZ": 23,
+  "PS4_CIRCLE": 18,
+  "PS4_CROSS": 19,
+  "PS4_DOWN": 14,
+  "PS4_FINGER1": 30,
+  "PS4_FINGER1X": 28,
+  "PS4_FINGER1Y": 29,
+  "PS4_FINGER2": 33,
+  "PS4_FINGER2X": 31,
+  "PS4_FINGER2Y": 32,
+  "PS4_GYROX": 24,
+  "PS4_GYROY": 25,
+  "PS4_GYROZ": 26,
+  "PS4_L1": 6,
+  "PS4_L2": 7,
+  "PS4_L3": 8,
+  "PS4_LEFT": 15,
+  "PS4_LX": 11,
+  "PS4_LY": 12,
+  "PS4_OPTIONS": 2,
+  "PS4_PS": 0,
+  "PS4_R1": 3,
+  "PS4_R2": 4,
+  "PS4_R3": 5,
+  "PS4_RIGHT": 16,
+  "PS4_RX": 9,
+  "PS4_RY": 10,
+  "PS4_SHARE": 1,
+  "PS4_SQUARE": 20,
+  "PS4_TOUCH": 27,
+  "PS4_TRIANGLE": 17,
+  "PS4_UP": 13,
+  "PS5_ACCX": 21,
+  "PS5_ACCY": 22,
+  "PS5_ACCZ": 23,
+  "PS5_CIRCLE": 18,
+  "PS5_CROSS": 19,
+  "PS5_DOWN": 14,
+  "PS5_FINGER1": 30,
+  "PS5_FINGER1X": 28,
+  "PS5_FINGER1Y": 29,
+  "PS5_FINGER2": 33,
+  "PS5_FINGER2X": 31,
+  "PS5_FINGER2Y": 32,
+  "PS5_GYROX": 24,
+  "PS5_GYROY": 25,
+  "PS5_GYROZ": 26,
+  "PS5_L1": 6,
+  "PS5_L2": 7,
+  "PS5_L3": 8,
+  "PS5_LEFT": 15,
+  "PS5_LX": 11,
+  "PS5_LY": 12,
+  "PS5_MUTE": 50,
+  "PS5_OPTIONS": 2,
+  "PS5_PS": 0,
+  "PS5_R1": 3,
+  "PS5_R2": 4,
+  "PS5_R3": 5,
+  "PS5_RIGHT": 16,
+  "PS5_RX": 9,
+  "PS5_RY": 10,
+  "PS5_SHARE": 1,
+  "PS5_SQUARE": 20,
+  "PS5_TOUCH": 27,
+  "PS5_TRIANGLE": 17,
+  "PS5_UP": 13,
+  "SWI_A": 18,
+  "SWI_ACCX": 21,
+  "SWI_ACCY": 22,
+  "SWI_ACCZ": 23,
+  "SWI_B": 19,
+  "SWI_CAPTURE": 27,
+  "SWI_DOWN": 14,
+  "SWI_GYROX": 24,
+  "SWI_GYROY": 25,
+  "SWI_GYROZ": 26,
+  "SWI_HOME": 0,
+  "SWI_L": 6,
+  "SWI_L3": 8,
+  "SWI_LEFT": 15,
+  "SWI_LX": 11,
+  "SWI_LY": 12,
+  "SWI_MINUS": 1,
+  "SWI_PLUS": 2,
+  "SWI_R": 3,
+  "SWI_R3": 5,
+  "SWI_RIGHT": 16,
+  "SWI_RX": 9,
+  "SWI_RY": 10,
+  "SWI_UP": 13,
+  "SWI_X": 17,
+  "SWI_Y": 20,
+  "SWI_ZL": 7,
+  "SWI_ZR": 4,
+  "WII_A": 19,
+  "WII_ACCNX": 25,
+  "WII_ACCNY": 26,
+  "WII_ACCNZ": 27,
+  "WII_ACCX": 21,
+  "WII_ACCY": 22,
+  "WII_ACCZ": 23,
+  "WII_B": 18,
+  "WII_C": 6,
+  "WII_DOWN": 14,
+  "WII_HOME": 0,
+  "WII_IRX": 28,
+  "WII_IRY": 29,
+  "WII_LEFT": 15,
+  "WII_LT": 6,
+  "WII_LX": 11,
+  "WII_LY": 12,
+  "WII_MINUS": 1,
+  "WII_ONE": 5,
+  "WII_PLUS": 2,
+  "WII_R3": 5,
+  "WII_RIGHT": 16,
+  "WII_RT": 3,
+  "WII_RX": 9,
+  "WII_RY": 10,
+  "WII_TWO": 8,
+  "WII_UP": 13,
+  "WII_X": 17,
+  "WII_Y": 20,
+  "WII_Z": 7,
+  "WII_ZL": 7,
+  "WII_ZR": 4,
+  "XB1_A": 19,
+  "XB1_B": 18,
+  "XB1_DOWN": 14,
+  "XB1_GUIDE": 0,
+  "XB1_LB": 6,
+  "XB1_LEFT": 15,
+  "XB1_LS": 8,
+  "XB1_LT": 7,
+  "XB1_LX": 11,
+  "XB1_LY": 12,
+  "XB1_MENU": 2,
+  "XB1_PL1": 36,
+  "XB1_PL2": 37,
+  "XB1_PR1": 34,
+  "XB1_PR2": 35,
+  "XB1_RB": 3,
+  "XB1_RIGHT": 16,
+  "XB1_RS": 5,
+  "XB1_RT": 4,
+  "XB1_RX": 9,
+  "XB1_RY": 10,
+  "XB1_SHARE": 21,
+  "XB1_SYNC": 27,
+  "XB1_UP": 13,
+  "XB1_VIEW": 1,
+  "XB1_X": 20,
+  "XB1_XBOX": 0,
+  "XB1_Y": 17,
+  "XB360_A": 19,
+  "XB360_B": 18,
+  "XB360_BACK": 1,
+  "XB360_DOWN": 14,
+  "XB360_LB": 6,
+  "XB360_LEFT": 15,
+  "XB360_LS": 8,
+  "XB360_LT": 7,
+  "XB360_LX": 11,
+  "XB360_LY": 12,
+  "XB360_RB": 3,
+  "XB360_RIGHT": 16,
+  "XB360_RS": 5,
+  "XB360_RT": 4,
+  "XB360_RX": 9,
+  "XB360_RY": 10,
+  "XB360_START": 2,
+  "XB360_UP": 13,
+  "XB360_X": 20,
+  "XB360_XBOX": 0,
+  "XB360_Y": 17
+ },
+ "identifier_range": {
+  "PS3_ACCX": "-100 ~ 100",
+  "PS3_ACCY": "-100 ~ 100",
+  "PS3_ACCZ": "-100 ~ 100",
+  "PS3_CIRCLE": "0 ~ 100",
+  "PS3_CROSS": "0 ~ 100",
+  "PS3_DOWN": "0 | 100",
+  "PS3_GYRO": "-100 ~ 100",
+  "PS3_L1": "0 ~ 100",
+  "PS3_L2": "0 ~ 100",
+  "PS3_LEFT": "0 | 100",
+  "PS3_LS": "0 ~ 100",
+  "PS3_LX": "-100 ~ 100",
+  "PS3_LY": "-100 ~ 100",
+  "PS3_PS": "0 | 100",
+  "PS3_R1": "0 ~ 100",
+  "PS3_R2": "0 ~ 100",
+  "PS3_R3": "0 | 100",
+  "PS3_RIGHT": "0 | 100",
+  "PS3_RX": "-100 ~ 100",
+  "PS3_RY": "-100 ~ 100",
+  "PS3_SELECT": "0 | 100",
+  "PS3_SQUARE": "0 ~ 100",
+  "PS3_START": "0 | 100",
+  "PS3_TRIANGLE": "0 ~ 100",
+  "PS3_UP": "0 | 100",
+  "PS4_ACCX": "-25 ~ 25",
+  "PS4_ACCY": "-25 ~ 25",
+  "PS4_ACCZ": "-25 ~ 25",
+  "PS4_CIRCLE": "0 | 100",
+  "PS4_CROSS": "0 | 100",
+  "PS4_DOWN": "0 | 100",
+  "PS4_FINGER1": "0 | 100",
+  "PS4_FINGER1X": "-100 ~ 100",
+  "PS4_FINGER1Y": "-100 ~ 100",
+  "PS4_FINGER2": "0 | 100",
+  "PS4_FINGER2X": "-100 ~ 100",
+  "PS4_FINGER2Y": "-100 ~ 100",
+  "PS4_GYROX": "-25 ~ 25",
+  "PS4_GYROY": "-25 ~ 25",
+  "PS4_GYROZ": "-25 ~ 25",
+  "PS4_L1": "0 | 100",
+  "PS4_L2": "0 ~ 100",
+  "PS4_L3": "0 | 100",
+  "PS4_LEFT": "0 | 100",
+  "PS4_LX": "-100 ~ 100",
+  "PS4_LY": "-100 ~ 100",
+  "PS4_OPTIONS": "0 | 100",
+  "PS4_PS": "0 | 100",
+  "PS4_R1": "0 | 100",
+  "PS4_R2": "0 ~ 100",
+  "PS4_R3": "0 | 100",
+  "PS4_RIGHT": "0 | 100",
+  "PS4_RX": "-100 ~ 100",
+  "PS4_RY": "-100 ~ 100",
+  "PS4_SHARE": "0 | 100",
+  "PS4_SQUARE": "0 | 100",
+  "PS4_TOUCH": "0 | 100",
+  "PS4_TRIANGLE": "0 | 100",
+  "PS4_UP": "0 | 100",
+  "PS5_ACCX": "-100 ~ 100",
+  "PS5_ACCY": "-100 ~ 100",
+  "PS5_ACCZ": "-100 ~ 100",
+  "PS5_CIRCLE": "0 | 100",
+  "PS5_CROSS": "0 | 100",
+  "PS5_DOWN": "0 | 100",
+  "PS5_FINGER1": "0 | 100",
+  "PS5_FINGER1X": "-100 ~ 100",
+  "PS5_FINGER1Y": "-100 ~ 100",
+  "PS5_FINGER2": "0 | 100",
+  "PS5_FINGER2X": "-100 ~ 100",
+  "PS5_FINGER2Y": "-100 ~ 100",
+  "PS5_GYROX": "-100 ~ 100",
+  "PS5_GYROY": "-100 ~ 100",
+  "PS5_GYROZ": "-100 ~ 100",
+  "PS5_L1": "0 | 100",
+  "PS5_L2": "0 ~ 100",
+  "PS5_L3": "0 | 100",
+  "PS5_LEFT": "0 | 100",
+  "PS5_LX": "-100 ~ 100",
+  "PS5_LY": "-100 ~ 100",
+  "PS5_MUTE": "0 | 100",
+  "PS5_OPTIONS": "0 | 100",
+  "PS5_PS": "0 | 100",
+  "PS5_R1": "0 | 100",
+  "PS5_R2": "0 ~ 100",
+  "PS5_R3": "0 | 100",
+  "PS5_RIGHT": "0 | 100",
+  "PS5_RX": "-100 ~ 100",
+  "PS5_RY": "-100 ~ 100",
+  "PS5_SHARE": "0 | 100",
+  "PS5_SQUARE": "0 | 100",
+  "PS5_TOUCH": "0 | 100",
+  "PS5_TRIANGLE": "0 | 100",
+  "PS5_UP": "0 | 100",
+  "SWI_A": "0 | 100",
+  "SWI_ACCX": "-25 ~ 25",
+  "SWI_ACCY": "-25 ~ 25",
+  "SWI_ACCZ": "-25 ~ 25",
+  "SWI_B": "0 | 100",
+  "SWI_CAPTURE": "0 | 100",
+  "SWI_DOWN": "0 | 100",
+  "SWI_GYROX": "-25 ~ 25",
+  "SWI_GYROY": "-25 ~ 25",
+  "SWI_GYROZ": "-25 ~ 25",
+  "SWI_HOME": "0 | 100",
+  "SWI_L": "0 | 100",
+  "SWI_L3": "0 | 100",
+  "SWI_LEFT": "0 | 100",
+  "SWI_LX": "-100 ~ 100",
+  "SWI_LY": "-100 ~ 100",
+  "SWI_MINUS": "0 | 100",
+  "SWI_PLUS": "0 | 100",
+  "SWI_R": "0 | 100",
+  "SWI_R3": "0 | 100",
+  "SWI_RIGHT": "0 | 100",
+  "SWI_RX": "-100 ~ 100",
+  "SWI_RY": "-100 ~ 100",
+  "SWI_UP": "0 | 100",
+  "SWI_X": "0 | 100",
+  "SWI_Y": "0 | 100",
+  "SWI_ZL": "0 ~ 100",
+  "SWI_ZR": "0 ~ 100",
+  "WII_A": "0 | 100",
+  "WII_ACCNX": "-100 ~ 100",
+  "WII_ACCNY": "-100 ~ 100",
+  "WII_ACCNZ": "-100 ~ 100",
+  "WII_ACCX": "-100 ~ 100",
+  "WII_ACCY": "-100 ~ 100",
+  "WII_ACCZ": "-100 ~ 100",
+  "WII_B": "0 | 100",
+  "WII_C": "0 | 100",
+  "WII_DOWN": "0 | 100",
+  "WII_HOME": "0 | 100",
+  "WII_IRX": "-100 ~ 100",
+  "WII_IRY": "-100 ~ 100",
+  "WII_LEFT": "0 | 100",
+  "WII_LT": "0 ~ 100",
+  "WII_LX": "-100 ~ 100",
+  "WII_LY": "-100 ~ 100",
+  "WII_MINUS": "0 | 100",
+  "WII_ONE": "0 | 100",
+  "WII_PLUS": "0 | 100",
+  "WII_R3": "0 | 100",
+  "WII_RIGHT": "0 | 100",
+  "WII_RT": "0 ~ 100",
+  "WII_RX": "-100 ~ 100",
+  "WII_RY": "-100 ~ 100",
+  "WII_TWO": "0 | 100",
+  "WII_UP": "0 | 100",
+  "WII_X": "0 | 100",
+  "WII_Y": "0 | 100",
+  "WII_Z": "0 ~ 100",
+  "WII_ZL": "0 ~ 100",
+  "WII_ZR": "0 ~ 100",
+  "XB1_A": "0 | 100",
+  "XB1_B": "0 | 100",
+  "XB1_DOWN": "0 | 100",
+  "XB1_GUIDE": "0 | 100",
+  "XB1_LB": "0 | 100",
+  "XB1_LEFT": "0 | 100",
+  "XB1_LS": "0 | 100",
+  "XB1_LT": "0 ~ 100",
+  "XB1_LX": "-100 ~ 100",
+  "XB1_LY": "-100 ~ 100",
+  "XB1_MENU": "0 | 100",
+  "XB1_PL1": "0 | 100",
+  "XB1_PL2": "0 | 100",
+  "XB1_PR1": "0 | 100",
+  "XB1_PR2": "0 | 100",
+  "XB1_RB": "0 | 100",
+  "XB1_RIGHT": "0 | 100",
+  "XB1_RS": "0 | 100",
+  "XB1_RT": "0 ~ 100",
+  "XB1_RX": "-100 ~ 100",
+  "XB1_RY": "-100 ~ 100",
+  "XB1_SHARE": "0 | 100",
+  "XB1_SYNC": "0 | 100",
+  "XB1_UP": "0 | 100",
+  "XB1_VIEW": "0 | 100",
+  "XB1_X": "0 | 100",
+  "XB1_XBOX": "0 | 100",
+  "XB1_Y": "0 | 100",
+  "XB360_A": "0 | 100",
+  "XB360_B": "0 | 100",
+  "XB360_BACK": "0 | 100",
+  "XB360_DOWN": "0 | 100",
+  "XB360_LB": "0 | 100",
+  "XB360_LEFT": "0 | 100",
+  "XB360_LS": "0 | 100",
+  "XB360_LT": "0 ~ 100",
+  "XB360_LX": "-100 ~ 100",
+  "XB360_LY": "-100 ~ 100",
+  "XB360_RB": "0 | 100",
+  "XB360_RIGHT": "0 | 100",
+  "XB360_RS": "0 | 100",
+  "XB360_RT": "0 ~ 100",
+  "XB360_RX": "-100 ~ 100",
+  "XB360_RY": "-100 ~ 100",
+  "XB360_START": "0 | 100",
+  "XB360_UP": "0 | 100",
+  "XB360_X": "0 | 100",
+  "XB360_XBOX": "0 | 100",
+  "XB360_Y": "0 | 100"
+ },
+ "index_ranges": {
+  "0": [
+   "0 | 100"
+  ],
+  "1": [
+   "0 | 100"
+  ],
+  "2": [
+   "0 | 100"
+  ],
+  "3": [
+   "0 | 100",
+   "0 ~ 100"
+  ],
+  "4": [
+   "0 ~ 100"
+  ],
+  "5": [
+   "0 | 100"
+  ],
+  "6": [
+   "0 | 100",
+   "0 ~ 100"
+  ],
+  "7": [
+   "0 ~ 100"
+  ],
+  "8": [
+   "0 | 100",
+   "0 ~ 100"
+  ],
+  "9": [
+   "-100 ~ 100"
+  ],
+  "10": [
+   "-100 ~ 100"
+  ],
+  "11": [
+   "-100 ~ 100"
+  ],
+  "12": [
+   "-100 ~ 100"
+  ],
+  "13": [
+   "0 | 100"
+  ],
+  "14": [
+   "0 | 100"
+  ],
+  "15": [
+   "0 | 100"
+  ],
+  "16": [
+   "0 | 100"
+  ],
+  "17": [
+   "0 | 100",
+   "0 ~ 100"
+  ],
+  "18": [
+   "0 | 100",
+   "0 ~ 100"
+  ],
+  "19": [
+   "0 | 100",
+   "0 ~ 100"
+  ],
+  "20": [
+   "0 | 100",
+   "0 ~ 100"
+  ],
+  "21": [
+   "-100 ~ 100",
+   "-25 ~ 25",
+   "0 | 100"
+  ],
+  "22": [
+   "-100 ~ 100",
+   "-25 ~ 25"
+  ],
+  "23": [
+   "-100 ~ 100",
+   "-25 ~ 25"
+  ],
+  "24": [
+   "-100 ~ 100",
+   "-25 ~ 25"
+  ],
+  "25": [
+   "-100 ~ 100",
+   "-25 ~ 25"
+  ],
+  "26": [
+   "-100 ~ 100",
+   "-25 ~ 25"
+  ],
+  "27": [
+   "-100 ~ 100",
+   "0 | 100"
+  ],
+  "28": [
+   "-100 ~ 100"
+  ],
+  "29": [
+   "-100 ~ 100"
+  ],
+  "30": [
+   "0 | 100"
+  ],
+  "31": [
+   "-100 ~ 100"
+  ],
+  "32": [
+   "-100 ~ 100"
+  ],
+  "33": [
+   "0 | 100"
+  ],
+  "34": [
+   "0 | 100"
+  ],
+  "35": [
+   "0 | 100"
+  ],
+  "36": [
+   "0 | 100"
+  ],
+  "37": [
+   "0 | 100"
+  ],
+  "50": [
+   "0 | 100"
+  ]
+ },
+ "constants": {
+  "ACTIVE_CONFIG": 1,
+  "ALL_REMAPS": -1,
+  "ANALOG_GHOSTX": 58,
+  "ANALOG_GHOSTY": 59,
+  "ANALOG_LX": 56,
+  "ANALOG_LY": 57,
+  "ANALOG_RX": 54,
+  "ANALOG_RY": 55,
+  "ASCII_AMPERSAND": 38,
+  "ASCII_AND": 38,
+  "ASCII_APOSTROPHE": 39,
+  "ASCII_ASTERISK": 42,
+  "ASCII_AT": 64,
+  "ASCII_BACKSLASH": 92,
+  "ASCII_BACK_QUOTE": 96,
+  "ASCII_BAR": 124,
+  "ASCII_CARAT": 94,
+  "ASCII_CLOSE_BRACE": 125,
+  "ASCII_CLOSE_BRACKET": 93,
+  "ASCII_CLOSE_CURLY_BRACE": 125,
+  "ASCII_CLOSE_PARENTHESIS": 41,
+  "ASCII_COLON": 58,
+  "ASCII_COMMA": 44,
+  "ASCII_DIGIT0": 48,
+  "ASCII_DIGIT1": 49,
+  "ASCII_DIGIT2": 50,
+  "ASCII_DIGIT3": 51,
+  "ASCII_DIGIT4": 52,
+  "ASCII_DIGIT5": 53,
+  "ASCII_DIGIT6": 54,
+  "ASCII_DIGIT7": 55,
+  "ASCII_DIGIT8": 56,
+  "ASCII_DIGIT9": 57,
+  "ASCII_DOLLAR": 36,
+  "ASCII_DOUBLE_QUOTE": 34,
+  "ASCII_DPAD_DOWN": 132,
+  "ASCII_DPAD_LEFT": 133,
+  "ASCII_DPAD_RIGHT": 134,
+  "ASCII_DPAD_UP": 131,
+  "ASCII_EQUAL": 61,
+  "ASCII_EXCLAMATION": 33,
+  "ASCII_GRAVE": 96,
+  "ASCII_GREATER_THAN": 62,
+  "ASCII_LEFT_BRACE": 123,
+  "ASCII_LEFT_BRACKET": 91,
+  "ASCII_LEFT_CURLY_BRACE": 123,
+  "ASCII_LEFT_CURLY_BRACKET": 123,
+  "ASCII_LEFT_PARENTHESIS": 40,
+  "ASCII_LEFT_SQUARE_BRACKET": 91,
+  "ASCII_LESS_THAN": 60,
+  "ASCII_LOWER_A": 97,
+  "ASCII_LOWER_B": 98,
+  "ASCII_LOWER_C": 99,
+  "ASCII_LOWER_D": 100,
+  "ASCII_LOWER_E": 101,
+  "ASCII_LOWER_F": 102,
+  "ASCII_LOWER_G": 103,
+  "ASCII_LOWER_H": 104,
+  "ASCII_LOWER_I": 105,
+  "ASCII_LOWER_J": 106,
+  "ASCII_LOWER_K": 107,
+  "ASCII_LOWER_L": 108,
+  "ASCII_LOWER_M": 109,
+  "ASCII_LOWER_N": 110,
+  "ASCII_LOWER_O": 111,
+  "ASCII_LOWER_P": 112,
+  "ASCII_LOWER_Q": 113,
+  "ASCII_LOWER_R": 114,
+  "ASCII_LOWER_S": 115,
+  "ASCII_LOWER_T": 116,
+  "ASCII_LOWER_U": 117,
+  "ASCII_LOWER_V": 118,
+  "ASCII_LOWER_W": 119,
+  "ASCII_LOWER_X": 120,
+  "ASCII_LOWER_Y": 121,
+  "ASCII_LOWER_Z": 122,
+  "ASCII_MINUS": 45,
+  "ASCII_OPEN_BRACE": 123,
+  "ASCII_OPEN_BRACKET": 91,
+  "ASCII_OPEN_CURLY_BRACE": 123,
+  "ASCII_OPEN_PARENTHESIS": 40,
+  "ASCII_OPEN_SQUARE_BRACKET": 91,
+  "ASCII_PERCENT": 37,
+  "ASCII_PERIOD": 46,
+  "ASCII_PIPE": 124,
+  "ASCII_PLUS": 43,
+  "ASCII_POUND": 35,
+  "ASCII_PS_CIRCLE": 128,
+  "ASCII_PS_CROSS": 127,
+  "ASCII_PS_SQUARE": 129,
+  "ASCII_PS_TRIANGLE": 130,
+  "ASCII_QUESTION": 63,
+  "ASCII_QUOTE": 34,
+  "ASCII_RIGHT_BRACE": 125,
+  "ASCII_RIGHT_BRACKET": 93,
+  "ASCII_RIGHT_CURLY_BRACE": 125,
+  "ASCII_RIGHT_CURLY_BRACKET": 125,
+  "ASCII_RIGHT_PARENTHESIS": 41,
+  "ASCII_RIGHT_SQUARE_BRACKET": 93,
+  "ASCII_SEMICOLON": 59,
+  "ASCII_SINGLE_QUOTE": 39,
+  "ASCII_SLASH": 47,
+  "ASCII_SPACE": 32,
+  "ASCII_TILDE": 126,
+  "ASCII_UNDERSCORE": 95,
+  "ASCII_UPPER_A": 65,
+  "ASCII_UPPER_B": 66,
+  "ASCII_UPPER_C": 67,
+  "ASCII_UPPER_D": 68,
+  "ASCII_UPPER_E": 69,
+  "ASCII_UPPER_F": 70,
+  "ASCII_UPPER_G": 71,
+  "ASCII_UPPER_H": 72,
+  "ASCII_UPPER_I": 73,
+  "ASCII_UPPER_J": 74,
+  "ASCII_UPPER_K": 75,
+  "ASCII_UPPER_L": 76,
+  "ASCII_UPPER_M": 77,
+  "ASCII_UPPER_N": 78,
+  "ASCII_UPPER_O": 79,
+  "ASCII_UPPER_P": 80,
+  "ASCII_UPPER_Q": 81,
+  "ASCII_UPPER_R": 82,
+  "ASCII_UPPER_S": 83,
+  "ASCII_UPPER_T": 84,
+  "ASCII_UPPER_U": 85,
+  "ASCII_UPPER_V": 86,
+  "ASCII_UPPER_W": 87,
+  "ASCII_UPPER_X": 88,
+  "ASCII_UPPER_Y": 89,
+  "ASCII_UPPER_Z": 90,
+  "ASCII_VERTICAL_BAR": 124,
+  "ASCII_XB_MENU": 136,
+  "ASCII_XB_VIEW": 135,
+  "BITMASK_1": 1,
+  "BITMASK_10": 512,
+  "BITMASK_11": 1024,
+  "BITMASK_12": 2048,
+  "BITMASK_13": 4096,
+  "BITMASK_14": 8192,
+  "BITMASK_15": 16384,
+  "BITMASK_16": 32768,
+  "BITMASK_17": 65536,
+  "BITMASK_18": 131072,
+  "BITMASK_19": 262144,
+  "BITMASK_2": 2,
+  "BITMASK_20": 524288,
+  "BITMASK_21": 1048576,
+  "BITMASK_22": 2097152,
+  "BITMASK_23": 4194304,
+  "BITMASK_24": 8388608,
+  "BITMASK_25": 16777216,
+  "BITMASK_26": 33554432,
+  "BITMASK_27": 67108864,
+  "BITMASK_28": 134217728,
+  "BITMASK_29": 268435456,
+  "BITMASK_3": 4,
+  "BITMASK_30": 536870912,
+  "BITMASK_31": 1073741824,
+  "BITMASK_32": -2147483648,
+  "BITMASK_4": 8,
+  "BITMASK_5": 16,
+  "BITMASK_6": 32,
+  "BITMASK_7": 64,
+  "BITMASK_8": 128,
+  "BITMASK_9": 256,
+  "DS4_BLUE": 4,
+  "DS4_GREEN": 6,
+  "DS4_RED": 5,
+  "DZ_CIRCLE": 101,
+  "FALSE": 0,
+  "INT32_MAX": 2147483647,
+  "INT32_MIN": -2147483648,
+  "KEY_0": 39,
+  "KEY_1": 30,
+  "KEY_102ND": 100,
+  "KEY_2": 31,
+  "KEY_3": 32,
+  "KEY_4": 33,
+  "KEY_5": 34,
+  "KEY_6": 35,
+  "KEY_7": 36,
+  "KEY_8": 37,
+  "KEY_9": 38,
+  "KEY_A": 4,
+  "KEY_AGAIN": 121,
+  "KEY_APOSTROPHE": 52,
+  "KEY_B": 5,
+  "KEY_BACKSLASH": 49,
+  "KEY_BACKSPACE": 42,
+  "KEY_C": 6,
+  "KEY_CAPSLOCK": 57,
+  "KEY_COMMA": 54,
+  "KEY_COMPOSE": 101,
+  "KEY_COPY": 124,
+  "KEY_CUT": 123,
+  "KEY_D": 7,
+  "KEY_DELETE": 76,
+  "KEY_DOT": 55,
+  "KEY_DOWN": 81,
+  "KEY_E": 8,
+  "KEY_END": 77,
+  "KEY_ENTER": 40,
+  "KEY_EQUAL": 46,
+  "KEY_ESC": 41,
+  "KEY_F": 9,
+  "KEY_F1": 58,
+  "KEY_F10": 67,
+  "KEY_F11": 68,
+  "KEY_F12": 69,
+  "KEY_F13": 104,
+  "KEY_F14": 105,
+  "KEY_F15": 106,
+  "KEY_F16": 107,
+  "KEY_F17": 108,
+  "KEY_F18": 109,
+  "KEY_F19": 110,
+  "KEY_F2": 59,
+  "KEY_F20": 111,
+  "KEY_F21": 112,
+  "KEY_F22": 113,
+  "KEY_F23": 114,
+  "KEY_F24": 115,
+  "KEY_F3": 60,
+  "KEY_F4": 61,
+  "KEY_F5": 62,
+  "KEY_F6": 63,
+  "KEY_F7": 64,
+  "KEY_F8": 65,
+  "KEY_F9": 66,
+  "KEY_FIND": 126,
+  "KEY_FRONT": 119,
+  "KEY_G": 10,
+  "KEY_GRAVE": 53,
+  "KEY_H": 11,
+  "KEY_HANGEUL": 144,
+  "KEY_HANJA": 145,
+  "KEY_HASHTILDE": 50,
+  "KEY_HELP": 117,
+  "KEY_HENKAN": 138,
+  "KEY_HIRAGANA": 147,
+  "KEY_HOME": 74,
+  "KEY_I": 12,
+  "KEY_INSERT": 73,
+  "KEY_J": 13,
+  "KEY_K": 14,
+  "KEY_KATAKANA": 146,
+  "KEY_KATAKANAHIRAGANA": 136,
+  "KEY_KP0": 98,
+  "KEY_KP1": 89,
+  "KEY_KP2": 90,
+  "KEY_KP3": 91,
+  "KEY_KP4": 92,
+  "KEY_KP5": 93,
+  "KEY_KP6": 94,
+  "KEY_KP7": 95,
+  "KEY_KP8": 96,
+  "KEY_KP9": 97,
+  "KEY_KPASTERISK": 85,
+  "KEY_KPCOMMA": 133,
+  "KEY_KPDOT": 99,
+  "KEY_KPENTER": 88,
+  "KEY_KPEQUAL": 103,
+  "KEY_KPJPCOMMA": 140,
+  "KEY_KPLEFTPAREN": 182,
+  "KEY_KPMINUS": 86,
+  "KEY_KPPLUS": 87,
+  "KEY_KPRIGHTPAREN": 183,
+  "KEY_KPSLASH": 84,
+  "KEY_L": 15,
+  "KEY_LEFT": 80,
+  "KEY_LEFTALT": 226,
+  "KEY_LEFTBRACE": 47,
+  "KEY_LEFTCTRL": 224,
+  "KEY_LEFTMETA": 227,
+  "KEY_LEFTSHIFT": 225,
+  "KEY_M": 16,
+  "KEY_MEDIA_BACK": 241,
+  "KEY_MEDIA_CALC": 251,
+  "KEY_MEDIA_COFFEE": 249,
+  "KEY_MEDIA_EDIT": 247,
+  "KEY_MEDIA_EJECTCD": 236,
+  "KEY_MEDIA_FIND": 244,
+  "KEY_MEDIA_FORWARD": 242,
+  "KEY_MEDIA_MUTE": 239,
+  "KEY_MEDIA_NEXTSONG": 235,
+  "KEY_MEDIA_PLAYPAUSE": 232,
+  "KEY_MEDIA_PREVIOUSSONG": 234,
+  "KEY_MEDIA_REFRESH": 250,
+  "KEY_MEDIA_SCROLLDOWN": 246,
+  "KEY_MEDIA_SCROLLUP": 245,
+  "KEY_MEDIA_SLEEP": 248,
+  "KEY_MEDIA_STOP": 243,
+  "KEY_MEDIA_STOPCD": 233,
+  "KEY_MEDIA_VOLUMEDOWN": 238,
+  "KEY_MEDIA_VOLUMEUP": 237,
+  "KEY_MEDIA_WWW": 240,
+  "KEY_MINUS": 45,
+  "KEY_MUHENKAN": 139,
+  "KEY_MUTE": 127,
+  "KEY_N": 17,
+  "KEY_NUMLOCK": 83,
+  "KEY_O": 18,
+  "KEY_OPEN": 116,
+  "KEY_P": 19,
+  "KEY_PAGEDOWN": 78,
+  "KEY_PAGEUP": 75,
+  "KEY_PASTE": 125,
+  "KEY_PAUSE": 72,
+  "KEY_POWER": 102,
+  "KEY_PROPS": 118,
+  "KEY_Q": 20,
+  "KEY_R": 21,
+  "KEY_RIGHT": 79,
+  "KEY_RIGHTALT": 230,
+  "KEY_RIGHTBRACE": 48,
+  "KEY_RIGHTCTRL": 228,
+  "KEY_RIGHTMETA": 231,
+  "KEY_RIGHTSHIFT": 229,
+  "KEY_RO": 135,
+  "KEY_S": 22,
+  "KEY_SCROLLLOCK": 71,
+  "KEY_SEMICOLON": 51,
+  "KEY_SLASH": 56,
+  "KEY_SPACE": 44,
+  "KEY_STOP": 120,
+  "KEY_SYSRQ": 70,
+  "KEY_T": 23,
+  "KEY_TAB": 43,
+  "KEY_U": 24,
+  "KEY_UNDO": 122,
+  "KEY_UP": 82,
+  "KEY_V": 25,
+  "KEY_VOLUMEDOWN": 129,
+  "KEY_VOLUMEUP": 128,
+  "KEY_W": 26,
+  "KEY_X": 27,
+  "KEY_Y": 28,
+  "KEY_YEN": 137,
+  "KEY_Z": 29,
+  "KEY_ZENKAKUHANKAKU": 148,
+  "LED_1": 0,
+  "LED_2": 1,
+  "LED_3": 2,
+  "LED_4": 3,
+  "LED_NONE": -1,
+  "MOD_LALT": 4,
+  "MOD_LCTRL": 1,
+  "MOD_LGUI": 8,
+  "MOD_LSHIFT": 2,
+  "MOD_RALT": 64,
+  "MOD_RCTRL": 16,
+  "MOD_RGUI": 128,
+  "MOD_RSHIFT": 32,
+  "NOT_USE": 0,
+  "OLED_BLACK": 0,
+  "OLED_CIRCLE": 128,
+  "OLED_CROSS": 127,
+  "OLED_DOWN": 132,
+  "OLED_FONT_LARGE": 2,
+  "OLED_FONT_LARGE_HEIGHT": 26,
+  "OLED_FONT_LARGE_WIDTH": 16,
+  "OLED_FONT_MEDIUM": 1,
+  "OLED_FONT_MEDIUM_HEIGHT": 18,
+  "OLED_FONT_MEDIUM_WIDTH": 11,
+  "OLED_FONT_SMALL": 0,
+  "OLED_FONT_SMALL_HEIGHT": 10,
+  "OLED_FONT_SMALL_WIDTH": 7,
+  "OLED_HEIGHT": 64,
+  "OLED_LEFT": 133,
+  "OLED_MENU": 136,
+  "OLED_RIGHT": 134,
+  "OLED_SQUARE": 129,
+  "OLED_TRIANGLE": 130,
+  "OLED_UP": 131,
+  "OLED_VIEW": 135,
+  "OLED_WHITE": 1,
+  "OLED_WIDTH": 128,
+  "PENDING_CONFIG": 0,
+  "PIO_AUTO": 0,
+  "PIO_NONE": 0,
+  "PIO_PS3": 1,
+  "PIO_PS4": 4,
+  "PIO_PS5": 7,
+  "PIO_SWITCH": 6,
+  "PIO_WII": 3,
+  "PIO_XB1": 5,
+  "PIO_XB360": 2,
+  "POLAR_ANGLE": 1,
+  "POLAR_GHOST": 6,
+  "POLAR_LS": 4,
+  "POLAR_LX": 46,
+  "POLAR_LY": 47,
+  "POLAR_RADIUS": 0,
+  "POLAR_RS": 2,
+  "POLAR_RX": 44,
+  "POLAR_RY": 45,
+  "PS4T_P1": 1,
+  "PS4T_P1X": 2,
+  "PS4T_P1Y": 3,
+  "PS4T_P2": 16,
+  "PS4T_P2X": 32,
+  "PS4T_P2Y": 48,
+  "PS4_BLUE": 0,
+  "PS4_GREEN": 2,
+  "PS4_RED": 1,
+  "PS5_ADT_CR": 1,
+  "PS5_ADT_EF1": 3,
+  "PS5_ADT_EF2": 4,
+  "PS5_ADT_FORCE1": 2,
+  "PS5_ADT_FORCE2": 3,
+  "PS5_ADT_FREQ": 9,
+  "PS5_ADT_MODE": 0,
+  "PS5_ADT_NR": 0,
+  "PS5_ADT_OFF": 5,
+  "PS5_ADT_SR": 2,
+  "PS5_ADT_START": 1,
+  "PS5_ADT_STRENGTH_HIGH": 6,
+  "PS5_ADT_STRENGTH_LOW": 4,
+  "PS5_ADT_STRENGTH_MID": 5,
+  "PS5_ADT_UNK1": 7,
+  "PS5_ADT_UNK2": 8,
+  "PS5_ADT_UNK3": 10,
+  "PS5_HAPTICS_L": 26,
+  "PS5_HAPTICS_R": 27,
+  "RUMBLE_A": 0,
+  "RUMBLE_B": 1,
+  "RUMBLE_LT": 3,
+  "RUMBLE_RT": 2,
+  "SPVAR_1": -32768,
+  "SPVAR_10": -32759,
+  "SPVAR_11": -32758,
+  "SPVAR_12": -32757,
+  "SPVAR_13": -32756,
+  "SPVAR_14": -32755,
+  "SPVAR_15": -32754,
+  "SPVAR_16": -32753,
+  "SPVAR_17": -32752,
+  "SPVAR_18": -32751,
+  "SPVAR_19": -32750,
+  "SPVAR_2": -32767,
+  "SPVAR_20": -32749,
+  "SPVAR_21": -32748,
+  "SPVAR_22": -32747,
+  "SPVAR_23": -32746,
+  "SPVAR_24": -32745,
+  "SPVAR_25": -32744,
+  "SPVAR_26": -32743,
+  "SPVAR_27": -32742,
+  "SPVAR_28": -32741,
+  "SPVAR_29": -32740,
+  "SPVAR_3": -32766,
+  "SPVAR_30": -32739,
+  "SPVAR_31": -32738,
+  "SPVAR_32": -32737,
+  "SPVAR_33": -32736,
+  "SPVAR_34": -32735,
+  "SPVAR_35": -32734,
+  "SPVAR_36": -32733,
+  "SPVAR_37": -32732,
+  "SPVAR_38": -32731,
+  "SPVAR_39": -32730,
+  "SPVAR_4": -32765,
+  "SPVAR_40": -32729,
+  "SPVAR_41": -32728,
+  "SPVAR_42": -32727,
+  "SPVAR_43": -32726,
+  "SPVAR_44": -32725,
+  "SPVAR_45": -32724,
+  "SPVAR_46": -32723,
+  "SPVAR_47": -32722,
+  "SPVAR_48": -32721,
+  "SPVAR_49": -32720,
+  "SPVAR_5": -32764,
+  "SPVAR_50": -32719,
+  "SPVAR_51": -32718,
+  "SPVAR_52": -32717,
+  "SPVAR_53": -32716,
+  "SPVAR_54": -32715,
+  "SPVAR_55": -32714,
+  "SPVAR_56": -32713,
+  "SPVAR_57": -32712,
+  "SPVAR_58": -32711,
+  "SPVAR_59": -32710,
+  "SPVAR_6": -32763,
+  "SPVAR_60": -32709,
+  "SPVAR_61": -32708,
+  "SPVAR_62": -32707,
+  "SPVAR_63": -32706,
+  "SPVAR_64": -32705,
+  "SPVAR_7": -32762,
+  "SPVAR_8": -32761,
+  "SPVAR_9": -32760,
+  "TRUE": 1,
+  "ZENLINK_STATUS": 2
+ },
+ "traces": {
+  "TRACE_1": {
+   "value": 38,
+   "bits": 32
+  },
+  "TRACE_2": {
+   "value": 39,
+   "bits": 32
+  },
+  "TRACE_3": {
+   "value": 40,
+   "bits": 32
+  },
+  "TRACE_4": {
+   "value": 41,
+   "bits": 16
+  },
+  "TRACE_5": {
+   "value": 42,
+   "bits": 16
+  },
+  "TRACE_6": {
+   "value": 43,
+   "bits": 16
+  }
+ },
+ "functions": {
+  "set_bit": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "variable",
+     "type": "variable (lvalue)"
+    },
+    {
+     "name": "bit_index",
+     "type": "0-15 (16-bit firmware) or 0-31 (32-bit firmware)",
+     "recommended_range": "0..31"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-bit-functions#setbit"
+  },
+  "clear_bit": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "variable",
+     "type": "variable (lvalue)"
+    },
+    {
+     "name": "bit_index",
+     "type": "0-15 (16-bit firmware) or 0-31 (32-bit firmware)",
+     "recommended_range": "0..31"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-bit-functions#clearbit"
+  },
+  "test_bit": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "bool",
+   "params": [
+    {
+     "name": "value",
+     "type": "int expression"
+    },
+    {
+     "name": "bit_index",
+     "type": "0-15 (16-bit firmware) or 0-31 (32-bit firmware)",
+     "recommended_range": "0..31"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-bit-functions#testbit"
+  },
+  "set_bits": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "variable",
+     "type": "variable (lvalue)"
+    },
+    {
+     "name": "value",
+     "type": "int"
+    },
+    {
+     "name": "bit_index",
+     "type": "0-15 (16-bit firmware) or 0-31 (32-bit firmware)",
+     "recommended_range": "0..31"
+    },
+    {
+     "name": "bit_mask",
+     "type": "low-bit width mask (field width)"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-bit-functions#setbits"
+  },
+  "get_bits": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "value",
+     "type": "int expression"
+    },
+    {
+     "name": "bit_index",
+     "type": "0-15 (16-bit firmware) or 0-31 (32-bit firmware)",
+     "recommended_range": "0..31"
+    },
+    {
+     "name": "bit_mask",
+     "type": "low-bit width mask (field width)"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-bit-functions#getbits"
+  },
+  "combo_run": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "combo_name",
+     "type": "combo identifier"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-combo-functions#comborun"
+  },
+  "combo_running": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "bool",
+   "params": [
+    {
+     "name": "combo_name",
+     "type": "combo identifier"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-combo-functions#comborunning"
+  },
+  "combo_stop": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "combo_name",
+     "type": "combo identifier"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-combo-functions#combostop"
+  },
+  "combo_restart": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "combo_name",
+     "type": "combo identifier"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-combo-functions#comborestart"
+  },
+  "combo_suspend": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "combo_name",
+     "type": "combo identifier"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-combo-functions#combosuspend"
+  },
+  "combo_suspended": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "bool",
+   "params": [
+    {
+     "name": "combo_name",
+     "type": "combo identifier"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-combo-functions#combosuspended"
+  },
+  "combo_current_step": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "combo_name",
+     "type": "combo identifier"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-combo-functions#combocurrentstep"
+  },
+  "combo_step_time_left": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "combo_name",
+     "type": "combo identifier"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-combo-functions#combosteptimeleft"
+  },
+  "combo_stop_all": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-combo-functions#combostopall"
+  },
+  "combo_suspend_all": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-combo-functions#combosuspendall"
+  },
+  "combo_resume": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "combo_name",
+     "type": "combo identifier"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-combo-functions#comboresume"
+  },
+  "combo_resume_all": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-combo-functions#comboresumeall"
+  },
+  "wait": {
+   "kind": "combo_command",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "time",
+     "type": "ms (int; hard 0..VALUE_MAX, recommended 10..32767; AL-033)",
+     "recommended_range": "10..32767",
+     "hard_range": "0..VALUE_MAX"
+    }
+   ],
+   "bits": "both",
+   "only_in": [
+    "combo"
+   ],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-combo-functions#wait"
+  },
+  "call": {
+   "kind": "combo_command",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "combo_name",
+     "type": "combo identifier"
+    }
+   ],
+   "bits": "both",
+   "only_in": [
+    "combo"
+   ],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-combo-functions#call"
+  },
+  "abs": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "expression",
+     "type": "int"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-math-functions#abs"
+  },
+  "inv": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "expression",
+     "type": "int"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-math-functions#inv"
+  },
+  "pow": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "base_value",
+     "type": "int"
+    },
+    {
+     "name": "power_value",
+     "type": "int"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-math-functions"
+  },
+  "isqrt": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "expression",
+     "type": "int"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-math-functions#isqrt"
+  },
+  "random": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "min_value",
+     "type": "signed 32-bit in 32-bit mode"
+    },
+    {
+     "name": "max_value",
+     "type": "signed 32-bit in 32-bit mode"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-math-functions#random"
+  },
+  "clamp": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "value",
+     "type": "int"
+    },
+    {
+     "name": "low",
+     "type": "int"
+    },
+    {
+     "name": "high",
+     "type": "int"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/device-functions#clamp-function"
+  },
+  "min": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "a",
+     "type": "int"
+    },
+    {
+     "name": "b",
+     "type": "int"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-internal-functions#math-functions"
+  },
+  "max": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "a",
+     "type": "int"
+    },
+    {
+     "name": "b",
+     "type": "int"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-internal-functions#math-functions"
+  },
+  "get_rtime": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/MnBy-gpc-scripting-device-functions#getrtime"
+  },
+  "get_slot": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/MnBy-gpc-scripting-device-functions#getslot"
+  },
+  "load_slot": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "slot_number",
+     "type": "0..8; 0 unloads the current slot",
+     "recommended_range": "0..8"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/MnBy-gpc-scripting-device-functions#loadslot"
+  },
+  "get_ctrlbutton": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/MnBy-gpc-scripting-device-functions#getctrlbutton"
+  },
+  "vm_tctrl": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "timeout_offset",
+     "type": "-9..30",
+     "hard_range": "-9..30"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/MnBy-gpc-scripting-device-functions#vmtctrl"
+  },
+  "set_polar": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "stick",
+     "type": "POLAR_RS | POLAR_LS | POLAR_GHOST"
+    },
+    {
+     "name": "angle",
+     "type": "0-359",
+     "recommended_range": "0..359"
+    },
+    {
+     "name": "radius",
+     "type": "0..32767 (ZL); -32768..32767 (Z)",
+     "recommended_range": "0..32767"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-console-functions#setpolar"
+  },
+  "get_polar": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "stick",
+     "type": "POLAR_LS | POLAR_RS | POLAR_GHOST"
+    },
+    {
+     "name": "angle_or_radius",
+     "type": "POLAR_ANGLE(1) | POLAR_RADIUS(0)"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-device-functions#getpolar"
+  },
+  "get_ipolar": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "stick",
+     "type": "POLAR_LS | POLAR_RS | POLAR_GHOST"
+    },
+    {
+     "name": "angle_or_radius",
+     "type": "POLAR_ANGLE | POLAR_RADIUS"
+    }
+   ],
+   "bits": "32",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/new-32bit-updates#getipolar"
+  },
+  "set_polar2": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "stick",
+     "type": "POLAR_RS | POLAR_LS | POLAR_GHOST"
+    },
+    {
+     "name": "angle",
+     "type": "0..359, anticlockwise",
+     "recommended_range": "0..359"
+    },
+    {
+     "name": "radius",
+     "type": "0..15000",
+     "recommended_range": "0..15000"
+    }
+   ],
+   "bits": "32",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/new-32bit-updates#setpolar2"
+  },
+  "set_rgb": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "red",
+     "type": "0-255",
+     "recommended_range": "0..255"
+    },
+    {
+     "name": "green",
+     "type": "0-255",
+     "recommended_range": "0..255"
+    },
+    {
+     "name": "blue",
+     "type": "0-255",
+     "recommended_range": "0..255"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/MnBy-gpc-scripting-device-functions#setrgb"
+  },
+  "set_hsb": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "hue",
+     "type": "0..360 (360 = 0)",
+     "recommended_range": "0..360"
+    },
+    {
+     "name": "saturation",
+     "type": "0-100",
+     "recommended_range": "0..100"
+    },
+    {
+     "name": "brightness",
+     "type": "0-100",
+     "recommended_range": "0..100"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/MnBy-gpc-scripting-device-functions#sethsb"
+  },
+  "get_info": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "config",
+     "type": "PENDING_CONFIG | ACTIVE_CONFIG | ZENLINK_STATUS (1 connected, 3 + PS5 link; CL:24:62)"
+    }
+   ],
+   "bits": "32",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/new-32bit-updates#getinfo"
+  },
+  "pixel_oled": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "x",
+     "type": "0..127",
+     "recommended_range": "0..127"
+    },
+    {
+     "name": "y",
+     "type": "0..63",
+     "recommended_range": "0..63"
+    },
+    {
+     "name": "color",
+     "type": "0 (OLED_BLACK) | 1 (OLED_WHITE)"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-oled-display-functions#pixeloled"
+  },
+  "line_oled": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "x",
+     "type": "0..127",
+     "recommended_range": "0..127"
+    },
+    {
+     "name": "y",
+     "type": "0..63",
+     "recommended_range": "0..63"
+    },
+    {
+     "name": "tox",
+     "type": "0..127",
+     "recommended_range": "0..127"
+    },
+    {
+     "name": "toy",
+     "type": "0..63",
+     "recommended_range": "0..63"
+    },
+    {
+     "name": "thickness",
+     "type": "1..127",
+     "recommended_range": "1..127"
+    },
+    {
+     "name": "color",
+     "type": "0 (OLED_BLACK) | 1 (OLED_WHITE)"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-oled-display-functions#lineoled"
+  },
+  "rect_oled": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "x",
+     "type": "0..127",
+     "recommended_range": "0..127"
+    },
+    {
+     "name": "y",
+     "type": "0..63",
+     "recommended_range": "0..63"
+    },
+    {
+     "name": "width",
+     "type": "1..128 (x+w <= 128)",
+     "recommended_range": "1..128"
+    },
+    {
+     "name": "height",
+     "type": "1..64",
+     "recommended_range": "1..64"
+    },
+    {
+     "name": "fill",
+     "type": "0|1"
+    },
+    {
+     "name": "color",
+     "type": "0 (OLED_BLACK) | 1 (OLED_WHITE)"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-oled-display-functions#rectoled"
+  },
+  "circle_oled": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "x",
+     "type": "0..127",
+     "recommended_range": "0..127"
+    },
+    {
+     "name": "y",
+     "type": "0..63",
+     "recommended_range": "0..63"
+    },
+    {
+     "name": "radius",
+     "type": "1..63",
+     "recommended_range": "1..63"
+    },
+    {
+     "name": "fill",
+     "type": "0|1"
+    },
+    {
+     "name": "color",
+     "type": "0 (OLED_BLACK) | 1 (OLED_WHITE)"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-oled-display-functions#circleoled"
+  },
+  "putc_oled": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "position",
+     "type": "1..18",
+     "recommended_range": "1..18"
+    },
+    {
+     "name": "ascii",
+     "type": "32..136",
+     "recommended_range": "32..136"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-oled-display-functions#putcoled"
+  },
+  "puts_oled": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "x",
+     "type": "0..127",
+     "recommended_range": "0..127"
+    },
+    {
+     "name": "y",
+     "type": "0..63",
+     "recommended_range": "0..63"
+    },
+    {
+     "name": "font",
+     "type": "OLED_FONT_SMALL(0)|MEDIUM(1)|LARGE(2)"
+    },
+    {
+     "name": "length",
+     "type": "1..18",
+     "recommended_range": "1..18"
+    },
+    {
+     "name": "color",
+     "type": "0 (OLED_BLACK) | 1 (OLED_WHITE)"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-oled-display-functions#putsoled"
+  },
+  "cls_oled": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "color",
+     "type": "0|1"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-oled-display-functions#clsoled"
+  },
+  "print": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "x",
+     "type": "0..127",
+     "recommended_range": "0..127"
+    },
+    {
+     "name": "y",
+     "type": "0..63",
+     "recommended_range": "0..63"
+    },
+    {
+     "name": "font",
+     "type": "OLED_FONT_*"
+    },
+    {
+     "name": "color",
+     "type": "0 (OLED_BLACK) | 1 (OLED_WHITE)"
+    },
+    {
+     "name": "stringaddr",
+     "type": "addr(const string), a string-row address, or a string literal (Live >= 1.0.9, A-015)"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [
+    "printf (legacy name?)"
+   ],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-oled-display-functions#print"
+  },
+  "printf": {
+   "kind": "function",
+   "status": "deprecated",
+   "returns": "void",
+   "params": [
+    {
+     "name": "x",
+     "type": "0..127",
+     "recommended_range": "0..127"
+    },
+    {
+     "name": "y",
+     "type": "0..63",
+     "recommended_range": "0..63"
+    },
+    {
+     "name": "font",
+     "type": "OLED_FONT_*"
+    },
+    {
+     "name": "color",
+     "type": "0 (OLED_BLACK) | 1 (OLED_WHITE)"
+    },
+    {
+     "name": "stringaddr",
+     "type": "data-section offset"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": "GPC6011",
+   "aliases": [],
+   "doc_url": "https://guide.cronuszen.com/gpcscripting/gpc-script-guide/reference/core-built-ins"
+  },
+  "get_console": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-console-functions#getconsole"
+  },
+  "set_val": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "identifier",
+     "type": "BUTTON_MIN..BUTTON_MAX_EXTENDED",
+     "recommended_range": "BUTTON_MIN..BUTTON_MAX_EXTENDED"
+    },
+    {
+     "name": "value",
+     "type": "ZL: -100..100 (outside may warn); GPCWindows band per identifier, AL-026 (see recommended_range)",
+     "recommended_range": "per identifier (AL-026): TRACE_1..6 -100..100 (warning band only; stored at full width, TRACE_4..6 wrap to 16 bits); ANALOG_* -10000..10000; POLAR_*X/Y -32768..32767; identifiers documented as 0..100 (buttons, triggers) 0..100; other documented identifiers -100..100; undocumented identifiers and numeric arguments 0..100 if every documented identifier at that index is 0..100, else -100..100"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-console-functions#setval"
+  },
+  "block_all_inputs": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-console-functions#blockallinputs"
+  },
+  "ps4_authtimeout": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-console-functions#ps4authtimeout"
+  },
+  "output_reconnection": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-console-functions#outputreconnection"
+  },
+  "output_protocol": {
+   "kind": "function",
+   "status": "unsupported_on_zen",
+   "returns": "unknown",
+   "params": [
+    {
+     "name": "(unknown)",
+     "type": null
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-console-functions"
+  },
+  "get_led": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "led",
+     "type": "LED_1..LED_4 (0-3)",
+     "recommended_range": "LED_ID_MIN..LED_ID_MAX"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-led-functions#getled"
+  },
+  "get_rumble": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "rumble_identifier",
+     "type": "RUMBLE_* | PS5_HAPTICS_L/R (26/27)",
+     "recommended_range": "RUMBLE_MIN..RUMBLE_MAX"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-rumble-functions#getrumble"
+  },
+  "get_val": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "identifier",
+     "type": "BUTTON_MIN..BUTTON_MAX_EXTENDED",
+     "recommended_range": "BUTTON_MIN..BUTTON_MAX_EXTENDED"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#getval"
+  },
+  "get_lval": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "identifier",
+     "type": "BUTTON_MIN..BUTTON_MAX",
+     "recommended_range": "BUTTON_MIN..BUTTON_MAX"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#getlval"
+  },
+  "get_ptime": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "identifier",
+     "type": "BUTTON_MIN..BUTTON_MAX",
+     "recommended_range": "BUTTON_MIN..BUTTON_MAX"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#getptime"
+  },
+  "get_controller": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#getcontroller"
+  },
+  "get_battery": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#getbattery"
+  },
+  "event_press": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "bool",
+   "params": [
+    {
+     "name": "identifier",
+     "type": "BUTTON_MIN..BUTTON_MAX",
+     "recommended_range": "BUTTON_MIN..BUTTON_MAX"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#eventpress"
+  },
+  "event_release": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "bool",
+   "params": [
+    {
+     "name": "identifier",
+     "type": "BUTTON_MIN..BUTTON_MAX",
+     "recommended_range": "BUTTON_MIN..BUTTON_MAX"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#eventrelease"
+  },
+  "get_ival": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "identifier",
+     "type": "BUTTON_MIN..BUTTON_MAX_EXTENDED",
+     "recommended_range": "BUTTON_MIN..BUTTON_MAX_EXTENDED"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#getival"
+  },
+  "get_brtime": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "identifier",
+     "type": "BUTTON_MIN..BUTTON_MAX",
+     "recommended_range": "BUTTON_MIN..BUTTON_MAX"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#getbrtime"
+  },
+  "swap": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "identifier1",
+     "type": "BUTTON_MIN..BUTTON_MAX",
+     "recommended_range": "BUTTON_MIN..BUTTON_MAX"
+    },
+    {
+     "name": "identifier2",
+     "type": "BUTTON_MIN..BUTTON_MAX",
+     "recommended_range": "BUTTON_MIN..BUTTON_MAX"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#swap"
+  },
+  "block": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "identifier",
+     "type": "BUTTON_MIN..BUTTON_MAX",
+     "recommended_range": "BUTTON_MIN..BUTTON_MAX"
+    },
+    {
+     "name": "milliseconds",
+     "type": "1..TIME_MAX (recommended 20..4000)",
+     "recommended_range": "20..4000",
+     "hard_range": "1..TIME_MAX"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#block"
+  },
+  "sensitivity": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "identifier",
+     "type": "BUTTON_MIN..BUTTON_MAX",
+     "recommended_range": "BUTTON_MIN..BUTTON_MAX"
+    },
+    {
+     "name": "midpoint",
+     "type": "0..100",
+     "recommended_range": "0..100"
+    },
+    {
+     "name": "sensitivity",
+     "type": "0..327 (percent)",
+     "recommended_range": "0..327"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#sensitivity"
+  },
+  "deadzone": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "identifier_x",
+     "type": "BUTTON_MIN..BUTTON_MAX",
+     "recommended_range": "BUTTON_MIN..BUTTON_MAX"
+    },
+    {
+     "name": "identifier_y",
+     "type": "BUTTON_MIN..BUTTON_MAX",
+     "recommended_range": "BUTTON_MIN..BUTTON_MAX"
+    },
+    {
+     "name": "dzone_x",
+     "type": "-100..101 or DZ_CIRCLE",
+     "recommended_range": "-100..101"
+    },
+    {
+     "name": "dzone_y",
+     "type": "-100..100 (radius in circle mode)",
+     "recommended_range": "-100..100"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#deadzone"
+  },
+  "stickize": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "identifier_x",
+     "type": "PS4_LX/LY/RX/RY, POLAR_*, ANALOG_RX/RY/LX/LY, NOT_USE (not ANALOG_GHOSTX/Y)",
+     "recommended_range": "allowed value set: PS4_LX | PS4_LY | PS4_RX | PS4_RY | POLAR_RX | POLAR_RY | POLAR_LX | POLAR_LY | ANALOG_RX | ANALOG_RY | ANALOG_LX | ANALOG_LY | NOT_USE"
+    },
+    {
+     "name": "identifier_y",
+     "type": "as identifier_x",
+     "recommended_range": "allowed value set: PS4_LX | PS4_LY | PS4_RX | PS4_RY | POLAR_RX | POLAR_RY | POLAR_LX | POLAR_LY | ANALOG_RX | ANALOG_RY | ANALOG_LX | ANALOG_LY | NOT_USE"
+    },
+    {
+     "name": "radius",
+     "type": "0..141 (141 maps circle toward square)",
+     "recommended_range": "0..141"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#sticksize"
+  },
+  "ps4_touchpad": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "PS4T_constant",
+     "type": "PS4T_P1(1) P1X(2) P1Y(3) P2(16) P2X(32) P2Y(48)",
+     "const_only": true
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#ps4touchpad"
+  },
+  "ps4_set_touchpad": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "x",
+     "type": "-100..100",
+     "recommended_range": "-100..100"
+    },
+    {
+     "name": "y",
+     "type": "-100..100",
+     "recommended_range": "-100..100"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#ps4settouchpad"
+  },
+  "turn_off": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#turnoff"
+  },
+  "wiir_offscreen": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "bool",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [
+    "wii_offscreen"
+   ],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#wiiroffscreen"
+  },
+  "wii_offscreen": {
+   "kind": "function",
+   "status": "alias_candidate",
+   "returns": "bool",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#wiiroffscreen"
+  },
+  "get_adt": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "trigger",
+     "type": "PS5_L2 | PS5_R2"
+    },
+    {
+     "name": "identifier",
+     "type": "PS5_ADT_* field selector (0..10)",
+     "recommended_range": "0..10"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#getadt"
+  },
+  "set_adt": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "trigger",
+     "type": "PS5_L2 | PS5_R2"
+    },
+    {
+     "name": "identifier",
+     "type": "PS5_ADT_* field selector (0..10)",
+     "recommended_range": "0..10"
+    },
+    {
+     "name": "value",
+     "type": "0-255",
+     "recommended_range": "0..255"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#setadt"
+  },
+  "adt_off": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "trigger",
+     "type": "PS5_R2 | PS5_L2 (optional)"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions#adtoff"
+  },
+  "adt_cmp": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "bool",
+   "params": [
+    {
+     "name": "trigger",
+     "type": "PS5_R2 | PS5_L2"
+    },
+    {
+     "name": "record_address",
+     "type": "addr(const ps5adt record)"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions"
+  },
+  "addr": {
+   "kind": "operator",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "item",
+     "type": "const array / const string / image / ps5adt name"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-controller-functions"
+  },
+  "set_rumble": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "rumble_identifier",
+     "type": "RUMBLE_MIN..RUMBLE_MAX (includes PS5_HAPTICS_L)",
+     "recommended_range": "RUMBLE_MIN..RUMBLE_MAX"
+    },
+    {
+     "name": "rumble_speed",
+     "type": "0-100",
+     "recommended_range": "0..100"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-rumble-functions#setrumble"
+  },
+  "block_rumble": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-rumble-functions#blockrumble"
+  },
+  "reset_rumble": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-rumble-functions#resetrumble"
+  },
+  "set_led": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "led_identifier",
+     "type": "LED_1..LED_4 (0-3)",
+     "recommended_range": "LED_ID_MIN..LED_ID_MAX"
+    },
+    {
+     "name": "led_state",
+     "type": "0 off, 1 on, 2 blink fast, 3 blink slow",
+     "recommended_range": "LED_MIN..LED_MAX"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-led-functions#setled"
+  },
+  "set_ledx": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "led_identifier",
+     "type": "LED_1..LED_4, LED_NONE(-1) turns off all blinks",
+     "recommended_range": "-1, LED_ID_MIN..LED_ID_MAX"
+    },
+    {
+     "name": "no_of_blinks",
+     "type": "LEDX_MIN..LEDX_MAX (A-024: provisional 0..255)",
+     "recommended_range": "LEDX_MIN..LEDX_MAX"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-led-functions#setledx"
+  },
+  "get_ledx": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "bool",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-led-functions#getledx"
+  },
+  "reset_leds": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-led-functions#resetleds"
+  },
+  "get_ps4_lbar": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "color",
+     "type": "0..7 (lightbar-channel constant)",
+     "hard_range": "0..7"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-led-functions#getps4lbar"
+  },
+  "set_ps4_lbar": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "red",
+     "type": "0..255",
+     "recommended_range": "0..255"
+    },
+    {
+     "name": "green",
+     "type": "0..255",
+     "recommended_range": "0..255"
+    },
+    {
+     "name": "blue",
+     "type": "0..255",
+     "recommended_range": "0..255"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-led-functions#setps4lbar"
+  },
+  "get_keyboard": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "bool",
+   "params": [
+    {
+     "name": "key_constant",
+     "type": "keyboard usage 4..251",
+     "recommended_range": "4..251"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-keyboard-functions#getkeyboard"
+  },
+  "get_modifiers": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "mask",
+     "type": "MOD_* mask 1..255",
+     "recommended_range": "1..255"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-keyboard-functions#getmodifiers"
+  },
+  "get_mk": {
+   "kind": "function",
+   "status": "legacy_only",
+   "returns": "unknown",
+   "params": [
+    {
+     "name": "mk_type_identifier",
+     "type": "MK_GENERAL"
+    },
+    {
+     "name": "mk_general_identifier",
+     "type": "?"
+    },
+    {
+     "name": "mk_axis_identifier",
+     "type": "X, Y or unused"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-keyboard-functions"
+  },
+  "set_mk": {
+   "kind": "function",
+   "status": "legacy_only",
+   "returns": "unknown",
+   "params": [
+    {
+     "name": "(unknown)",
+     "type": null
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-core-keyboard-functions"
+  },
+  "dint8": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "index",
+     "type": "byte offset into the data section"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/data-section#functions"
+  },
+  "duint8": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "index",
+     "type": "byte offset into the data section"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/data-section#functions"
+  },
+  "dint16": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "index",
+     "type": "byte offset into the data section"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/data-section#functions"
+  },
+  "duint16": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "index",
+     "type": "byte offset into the data section"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/data-section#functions"
+  },
+  "dint32": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "index",
+     "type": "byte offset into the data section"
+    }
+   ],
+   "bits": "32",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/data-section#functions"
+  },
+  "dbyte": {
+   "kind": "function",
+   "status": "deprecated",
+   "returns": "int",
+   "params": [
+    {
+     "name": "index",
+     "type": "byte offset into the data section"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": "GPC9000",
+   "aliases": [],
+   "doc_url": "https://guide.cronuszen.com/gpcscripting/gpc-script-guide/reference/core-built-ins"
+  },
+  "dchar": {
+   "kind": "function",
+   "status": "deprecated",
+   "returns": "int",
+   "params": [
+    {
+     "name": "index",
+     "type": "byte offset into the data section"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": "GPC9000",
+   "aliases": [],
+   "doc_url": "https://guide.cronuszen.com/gpcscripting/gpc-script-guide/reference/core-built-ins"
+  },
+  "dword": {
+   "kind": "function",
+   "status": "deprecated",
+   "returns": "int",
+   "params": [
+    {
+     "name": "index",
+     "type": "byte offset into the data section"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": "GPC9000",
+   "aliases": [],
+   "doc_url": "https://guide.cronuszen.com/gpcscripting/gpc-script-guide/reference/core-built-ins"
+  },
+  "get_pvar": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "pvar_constant",
+     "type": "SPVAR_1..SPVAR_64 (values -32768..-32705)"
+    },
+    {
+     "name": "min_value",
+     "type": "int"
+    },
+    {
+     "name": "max_value",
+     "type": "int"
+    },
+    {
+     "name": "default_value",
+     "type": "int"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/persistent-memory#getpvar"
+  },
+  "set_pvar": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "pvar_constant",
+     "type": "SPVAR_1..SPVAR_64"
+    },
+    {
+     "name": "value",
+     "type": "int"
+    }
+   ],
+   "bits": "both",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/persistent-memory#setpvar"
+  },
+  "remap": {
+   "kind": "statement",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "source",
+     "type": "input identifier"
+    },
+    {
+     "name": "target",
+     "type": "output identifier"
+    }
+   ],
+   "bits": "both",
+   "only_in": [
+    "top-level (before main)"
+   ],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-remapping#remap"
+  },
+  "unmap": {
+   "kind": "statement",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "target",
+     "type": "output identifier | ALL_REMAPS(-1)"
+    }
+   ],
+   "bits": "both",
+   "only_in": [
+    "top-level (before main)"
+   ],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronus.support/gpc/gpc-scripting-remapping#unmap"
+  },
+  "adt_setx": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "trigger",
+     "type": "PS5_R2 | PS5_L2"
+    },
+    {
+     "name": "record_address",
+     "type": "addr(const ps5adt record)"
+    }
+   ],
+   "bits": "32",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronuszen.com/gpcscripting/gpc-script-guide/reference/core-built-ins"
+  },
+  "get_bvar": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "index",
+     "type": "0..1023",
+     "hard_range": "0..1023"
+    }
+   ],
+   "bits": "32",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronuszen.com/gpcscripting/gpc-script-guide/reference/additional-built-ins/device-timing-remapper-and-bvar-built-ins"
+  },
+  "set_bvar": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "index",
+     "type": "0..1023",
+     "hard_range": "0..1023"
+    },
+    {
+     "name": "value",
+     "type": "signed 16-bit, -32768..32767 (A-016)",
+     "recommended_range": "-32768..32767"
+    }
+   ],
+   "bits": "32",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronuszen.com/gpcscripting/gpc-script-guide/reference/additional-built-ins/device-timing-remapper-and-bvar-built-ins"
+  },
+  "save_eeprom": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [],
+   "bits": "32",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronuszen.com/gpcscripting/gpc-script-guide/reference/additional-built-ins/device-timing-remapper-and-bvar-built-ins"
+  },
+  "set_remapper": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "from",
+     "type": "BUTTON_MIN..BUTTON_MAX",
+     "recommended_range": "BUTTON_MIN..BUTTON_MAX"
+    },
+    {
+     "name": "to",
+     "type": "BUTTON_MIN..BUTTON_MAX",
+     "recommended_range": "BUTTON_MIN..BUTTON_MAX"
+    }
+   ],
+   "bits": "32",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronuszen.com/gpcscripting/gpc-script-guide/reference/additional-built-ins/device-timing-remapper-and-bvar-built-ins"
+  },
+  "image_oled": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "void",
+   "params": [
+    {
+     "name": "x",
+     "type": "0..127",
+     "recommended_range": "0..127"
+    },
+    {
+     "name": "y",
+     "type": "0..63",
+     "recommended_range": "0..63"
+    },
+    {
+     "name": "color",
+     "type": "OLED_BLACK | OLED_WHITE"
+    },
+    {
+     "name": "clear_background",
+     "type": "TRUE | FALSE"
+    },
+    {
+     "name": "image_address",
+     "type": "addr(const image)"
+    }
+   ],
+   "bits": "32",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronuszen.com/gpcscripting/gpc-script-guide/reference/additional-built-ins/oled-display-built-ins"
+  },
+  "sin": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "degrees",
+     "type": "0..360 static; runtime angles wrap (negatives OK)",
+     "recommended_range": "0..360"
+    }
+   ],
+   "bits": "32",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronuszen.com/gpcscripting/gpc-script-guide/reference/additional-built-ins/trigonometry-functions"
+  },
+  "cos": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "degrees",
+     "type": "0..360 static; runtime angles wrap",
+     "recommended_range": "0..360"
+    }
+   ],
+   "bits": "32",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronuszen.com/gpcscripting/gpc-script-guide/reference/additional-built-ins/trigonometry-functions"
+  },
+  "tan": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "degrees",
+     "type": "0..360",
+     "recommended_range": "0..360"
+    }
+   ],
+   "bits": "32",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronuszen.com/gpcscripting/gpc-script-guide/reference/additional-built-ins/trigonometry-functions"
+  },
+  "asin": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "value",
+     "type": "-10000..10000 (value x 10000)",
+     "hard_range": "-10000..10000"
+    }
+   ],
+   "bits": "32",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronuszen.com/gpcscripting/gpc-script-guide/reference/additional-built-ins/trigonometry-functions"
+  },
+  "acos": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "value",
+     "type": "-10000..10000 (value x 10000)",
+     "hard_range": "-10000..10000"
+    }
+   ],
+   "bits": "32",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronuszen.com/gpcscripting/gpc-script-guide/reference/additional-built-ins/trigonometry-functions"
+  },
+  "atan2": {
+   "kind": "function",
+   "status": "documented",
+   "returns": "int",
+   "params": [
+    {
+     "name": "y",
+     "type": "VALUE_MIN..VALUE_MAX (unscaled)",
+     "recommended_range": "VALUE_MIN..VALUE_MAX"
+    },
+    {
+     "name": "x",
+     "type": "VALUE_MIN..VALUE_MAX (unscaled)",
+     "recommended_range": "VALUE_MIN..VALUE_MAX"
+    }
+   ],
+   "bits": "32",
+   "only_in": [],
+   "deprecated_diag": null,
+   "aliases": [],
+   "doc_url": "https://guide.cronuszen.com/gpcscripting/gpc-script-guide/reference/additional-built-ins/trigonometry-functions"
+  }
+ }
+}

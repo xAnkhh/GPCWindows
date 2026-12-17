@@ -1,0 +1,5413 @@
+{
+ "constants": {
+  "ACTIVE_CONFIG": {
+   "value": 1,
+   "group": "provisional"
+  },
+  "ALL_REMAPS": {
+   "value": -1,
+   "group": "gpc-scripting-misc-constants"
+  },
+  "ANALOG_GHOSTX": {
+   "value": 58,
+   "group": "zl:polar-and-extended-analog-selectors"
+  },
+  "ANALOG_GHOSTY": {
+   "value": 59,
+   "group": "zl:polar-and-extended-analog-selectors"
+  },
+  "ANALOG_LX": {
+   "value": 56,
+   "group": "zl:polar-and-extended-analog-selectors"
+  },
+  "ANALOG_LY": {
+   "value": 57,
+   "group": "zl:polar-and-extended-analog-selectors"
+  },
+  "ANALOG_RX": {
+   "value": 54,
+   "group": "zl:polar-and-extended-analog-selectors"
+  },
+  "ANALOG_RY": {
+   "value": 55,
+   "group": "zl:polar-and-extended-analog-selectors"
+  },
+  "ASCII_AMPERSAND": {
+   "value": 38,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_AND": {
+   "value": 38,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_APOSTROPHE": {
+   "value": 39,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_ASTERISK": {
+   "value": 42,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_AT": {
+   "value": 64,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_BACKSLASH": {
+   "value": 92,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_BACK_QUOTE": {
+   "value": 96,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_BAR": {
+   "value": 124,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_CARAT": {
+   "value": 94,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_CLOSE_BRACE": {
+   "value": 125,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_CLOSE_BRACKET": {
+   "value": 93,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_CLOSE_CURLY_BRACE": {
+   "value": 125,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_CLOSE_PARENTHESIS": {
+   "value": 41,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_COLON": {
+   "value": 58,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_COMMA": {
+   "value": 44,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_DIGIT0": {
+   "value": 48,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_DIGIT1": {
+   "value": 49,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_DIGIT2": {
+   "value": 50,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_DIGIT3": {
+   "value": 51,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_DIGIT4": {
+   "value": 52,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_DIGIT5": {
+   "value": 53,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_DIGIT6": {
+   "value": 54,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_DIGIT7": {
+   "value": 55,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_DIGIT8": {
+   "value": 56,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_DIGIT9": {
+   "value": 57,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_DOLLAR": {
+   "value": 36,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_DOUBLE_QUOTE": {
+   "value": 34,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_DPAD_DOWN": {
+   "value": 132,
+   "group": "zl:ascii-and-oled-glyph-codes"
+  },
+  "ASCII_DPAD_LEFT": {
+   "value": 133,
+   "group": "zl:ascii-and-oled-glyph-codes"
+  },
+  "ASCII_DPAD_RIGHT": {
+   "value": 134,
+   "group": "zl:ascii-and-oled-glyph-codes"
+  },
+  "ASCII_DPAD_UP": {
+   "value": 131,
+   "group": "zl:ascii-and-oled-glyph-codes"
+  },
+  "ASCII_EQUAL": {
+   "value": 61,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_EXCLAMATION": {
+   "value": 33,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_GRAVE": {
+   "value": 96,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_GREATER_THAN": {
+   "value": 62,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LEFT_BRACE": {
+   "value": 123,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LEFT_BRACKET": {
+   "value": 91,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LEFT_CURLY_BRACE": {
+   "value": 123,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LEFT_CURLY_BRACKET": {
+   "value": 123,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LEFT_PARENTHESIS": {
+   "value": 40,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LEFT_SQUARE_BRACKET": {
+   "value": 91,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LESS_THAN": {
+   "value": 60,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_A": {
+   "value": 97,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_B": {
+   "value": 98,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_C": {
+   "value": 99,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_D": {
+   "value": 100,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_E": {
+   "value": 101,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_F": {
+   "value": 102,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_G": {
+   "value": 103,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_H": {
+   "value": 104,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_I": {
+   "value": 105,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_J": {
+   "value": 106,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_K": {
+   "value": 107,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_L": {
+   "value": 108,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_M": {
+   "value": 109,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_N": {
+   "value": 110,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_O": {
+   "value": 111,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_P": {
+   "value": 112,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_Q": {
+   "value": 113,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_R": {
+   "value": 114,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_S": {
+   "value": 115,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_T": {
+   "value": 116,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_U": {
+   "value": 117,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_V": {
+   "value": 118,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_W": {
+   "value": 119,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_X": {
+   "value": 120,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_Y": {
+   "value": 121,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_LOWER_Z": {
+   "value": 122,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_MINUS": {
+   "value": 45,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_OPEN_BRACE": {
+   "value": 123,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_OPEN_BRACKET": {
+   "value": 91,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_OPEN_CURLY_BRACE": {
+   "value": 123,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_OPEN_PARENTHESIS": {
+   "value": 40,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_OPEN_SQUARE_BRACKET": {
+   "value": 91,
+   "group": "zl:ascii-and-oled-glyph-codes"
+  },
+  "ASCII_PERCENT": {
+   "value": 37,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_PERIOD": {
+   "value": 46,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_PIPE": {
+   "value": 124,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_PLUS": {
+   "value": 43,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_POUND": {
+   "value": 35,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_PS_CIRCLE": {
+   "value": 128,
+   "group": "zl:ascii-and-oled-glyph-codes"
+  },
+  "ASCII_PS_CROSS": {
+   "value": 127,
+   "group": "zl:ascii-and-oled-glyph-codes"
+  },
+  "ASCII_PS_SQUARE": {
+   "value": 129,
+   "group": "zl:ascii-and-oled-glyph-codes"
+  },
+  "ASCII_PS_TRIANGLE": {
+   "value": 130,
+   "group": "zl:ascii-and-oled-glyph-codes"
+  },
+  "ASCII_QUESTION": {
+   "value": 63,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_QUOTE": {
+   "value": 34,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_RIGHT_BRACE": {
+   "value": 125,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_RIGHT_BRACKET": {
+   "value": 93,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_RIGHT_CURLY_BRACE": {
+   "value": 125,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_RIGHT_CURLY_BRACKET": {
+   "value": 125,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_RIGHT_PARENTHESIS": {
+   "value": 41,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_RIGHT_SQUARE_BRACKET": {
+   "value": 93,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_SEMICOLON": {
+   "value": 59,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_SINGLE_QUOTE": {
+   "value": 39,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_SLASH": {
+   "value": 47,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_SPACE": {
+   "value": 32,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_TILDE": {
+   "value": 126,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UNDERSCORE": {
+   "value": 95,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_A": {
+   "value": 65,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_B": {
+   "value": 66,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_C": {
+   "value": 67,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_D": {
+   "value": 68,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_E": {
+   "value": 69,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_F": {
+   "value": 70,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_G": {
+   "value": 71,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_H": {
+   "value": 72,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_I": {
+   "value": 73,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_J": {
+   "value": 74,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_K": {
+   "value": 75,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_L": {
+   "value": 76,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_M": {
+   "value": 77,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_N": {
+   "value": 78,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_O": {
+   "value": 79,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_P": {
+   "value": 80,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_Q": {
+   "value": 81,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_R": {
+   "value": 82,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_S": {
+   "value": 83,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_T": {
+   "value": 84,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_U": {
+   "value": 85,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_V": {
+   "value": 86,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_W": {
+   "value": 87,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_X": {
+   "value": 88,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_Y": {
+   "value": 89,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_UPPER_Z": {
+   "value": 90,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_VERTICAL_BAR": {
+   "value": 124,
+   "group": "gpc-scripting-ascii-constants"
+  },
+  "ASCII_XB_MENU": {
+   "value": 136,
+   "group": "zl:ascii-and-oled-glyph-codes"
+  },
+  "ASCII_XB_VIEW": {
+   "value": 135,
+   "group": "zl:ascii-and-oled-glyph-codes"
+  },
+  "BITMASK_1": {
+   "value": 1,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_10": {
+   "value": 512,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_11": {
+   "value": 1024,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_12": {
+   "value": 2048,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_13": {
+   "value": 4096,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_14": {
+   "value": 8192,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_15": {
+   "value": 16384,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_16": {
+   "value": 32768,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_17": {
+   "value": 65536,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_18": {
+   "value": 131072,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_19": {
+   "value": 262144,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_2": {
+   "value": 2,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_20": {
+   "value": 524288,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_21": {
+   "value": 1048576,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_22": {
+   "value": 2097152,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_23": {
+   "value": 4194304,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_24": {
+   "value": 8388608,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_25": {
+   "value": 16777216,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_26": {
+   "value": 33554432,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_27": {
+   "value": 67108864,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_28": {
+   "value": 134217728,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_29": {
+   "value": 268435456,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_3": {
+   "value": 4,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_30": {
+   "value": 536870912,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_31": {
+   "value": 1073741824,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_32": {
+   "value": -2147483648,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_4": {
+   "value": 8,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_5": {
+   "value": 16,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_6": {
+   "value": 32,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_7": {
+   "value": 64,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_8": {
+   "value": 128,
+   "group": "zl:32-bit-masks"
+  },
+  "BITMASK_9": {
+   "value": 256,
+   "group": "zl:32-bit-masks"
+  },
+  "DS4_BLUE": {
+   "value": 4,
+   "group": "gpc-scripting-led-constants"
+  },
+  "DS4_GREEN": {
+   "value": 6,
+   "group": "gpc-scripting-led-constants"
+  },
+  "DS4_RED": {
+   "value": 5,
+   "group": "gpc-scripting-led-constants"
+  },
+  "DZ_CIRCLE": {
+   "value": 101,
+   "group": "gpc-scripting-misc-constants"
+  },
+  "FALSE": {
+   "value": 0,
+   "group": "gpc-scripting-misc-constants"
+  },
+  "INT32_MAX": {
+   "value": 2147483647,
+   "group": "zl:provisional"
+  },
+  "INT32_MIN": {
+   "value": -2147483648,
+   "group": "provisional"
+  },
+  "KEY_0": {
+   "value": 39,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_1": {
+   "value": 30,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_102ND": {
+   "value": 100,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_2": {
+   "value": 31,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_3": {
+   "value": 32,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_4": {
+   "value": 33,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_5": {
+   "value": 34,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_6": {
+   "value": 35,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_7": {
+   "value": 36,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_8": {
+   "value": 37,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_9": {
+   "value": 38,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_A": {
+   "value": 4,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_AGAIN": {
+   "value": 121,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_APOSTROPHE": {
+   "value": 52,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_B": {
+   "value": 5,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_BACKSLASH": {
+   "value": 49,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_BACKSPACE": {
+   "value": 42,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_C": {
+   "value": 6,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_CAPSLOCK": {
+   "value": 57,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_COMMA": {
+   "value": 54,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_COMPOSE": {
+   "value": 101,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_COPY": {
+   "value": 124,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_CUT": {
+   "value": 123,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_D": {
+   "value": 7,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_DELETE": {
+   "value": 76,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_DOT": {
+   "value": 55,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_DOWN": {
+   "value": 81,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_E": {
+   "value": 8,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_END": {
+   "value": 77,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_ENTER": {
+   "value": 40,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_EQUAL": {
+   "value": 46,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_ESC": {
+   "value": 41,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F": {
+   "value": 9,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F1": {
+   "value": 58,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F10": {
+   "value": 67,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F11": {
+   "value": 68,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F12": {
+   "value": 69,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F13": {
+   "value": 104,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F14": {
+   "value": 105,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F15": {
+   "value": 106,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F16": {
+   "value": 107,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F17": {
+   "value": 108,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F18": {
+   "value": 109,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F19": {
+   "value": 110,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F2": {
+   "value": 59,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F20": {
+   "value": 111,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F21": {
+   "value": 112,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F22": {
+   "value": 113,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F23": {
+   "value": 114,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F24": {
+   "value": 115,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F3": {
+   "value": 60,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F4": {
+   "value": 61,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F5": {
+   "value": 62,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F6": {
+   "value": 63,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F7": {
+   "value": 64,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F8": {
+   "value": 65,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_F9": {
+   "value": 66,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_FIND": {
+   "value": 126,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_FRONT": {
+   "value": 119,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_G": {
+   "value": 10,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_GRAVE": {
+   "value": 53,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_H": {
+   "value": 11,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_HANGEUL": {
+   "value": 144,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_HANJA": {
+   "value": 145,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_HASHTILDE": {
+   "value": 50,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_HELP": {
+   "value": 117,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_HENKAN": {
+   "value": 138,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_HIRAGANA": {
+   "value": 147,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_HOME": {
+   "value": 74,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_I": {
+   "value": 12,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_INSERT": {
+   "value": 73,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_J": {
+   "value": 13,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_K": {
+   "value": 14,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KATAKANA": {
+   "value": 146,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KATAKANAHIRAGANA": {
+   "value": 136,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KP0": {
+   "value": 98,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KP1": {
+   "value": 89,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KP2": {
+   "value": 90,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KP3": {
+   "value": 91,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KP4": {
+   "value": 92,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KP5": {
+   "value": 93,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KP6": {
+   "value": 94,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KP7": {
+   "value": 95,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KP8": {
+   "value": 96,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KP9": {
+   "value": 97,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KPASTERISK": {
+   "value": 85,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KPCOMMA": {
+   "value": 133,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KPDOT": {
+   "value": 99,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KPENTER": {
+   "value": 88,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KPEQUAL": {
+   "value": 103,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KPJPCOMMA": {
+   "value": 140,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KPLEFTPAREN": {
+   "value": 182,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KPMINUS": {
+   "value": 86,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KPPLUS": {
+   "value": 87,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KPRIGHTPAREN": {
+   "value": 183,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_KPSLASH": {
+   "value": 84,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_L": {
+   "value": 15,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_LEFT": {
+   "value": 80,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_LEFTALT": {
+   "value": 226,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_LEFTBRACE": {
+   "value": 47,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_LEFTCTRL": {
+   "value": 224,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_LEFTMETA": {
+   "value": 227,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_LEFTSHIFT": {
+   "value": 225,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_M": {
+   "value": 16,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_BACK": {
+   "value": 241,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_CALC": {
+   "value": 251,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_COFFEE": {
+   "value": 249,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_EDIT": {
+   "value": 247,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_EJECTCD": {
+   "value": 236,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_FIND": {
+   "value": 244,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_FORWARD": {
+   "value": 242,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_MUTE": {
+   "value": 239,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_NEXTSONG": {
+   "value": 235,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_PLAYPAUSE": {
+   "value": 232,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_PREVIOUSSONG": {
+   "value": 234,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_REFRESH": {
+   "value": 250,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_SCROLLDOWN": {
+   "value": 246,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_SCROLLUP": {
+   "value": 245,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_SLEEP": {
+   "value": 248,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_STOP": {
+   "value": 243,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_STOPCD": {
+   "value": 233,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_VOLUMEDOWN": {
+   "value": 238,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_VOLUMEUP": {
+   "value": 237,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MEDIA_WWW": {
+   "value": 240,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MINUS": {
+   "value": 45,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MUHENKAN": {
+   "value": 139,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_MUTE": {
+   "value": 127,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_N": {
+   "value": 17,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_NUMLOCK": {
+   "value": 83,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_O": {
+   "value": 18,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_OPEN": {
+   "value": 116,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_P": {
+   "value": 19,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_PAGEDOWN": {
+   "value": 78,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_PAGEUP": {
+   "value": 75,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_PASTE": {
+   "value": 125,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_PAUSE": {
+   "value": 72,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_POWER": {
+   "value": 102,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_PROPS": {
+   "value": 118,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_Q": {
+   "value": 20,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_R": {
+   "value": 21,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_RIGHT": {
+   "value": 79,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_RIGHTALT": {
+   "value": 230,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_RIGHTBRACE": {
+   "value": 48,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_RIGHTCTRL": {
+   "value": 228,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_RIGHTMETA": {
+   "value": 231,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_RIGHTSHIFT": {
+   "value": 229,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_RO": {
+   "value": 135,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_S": {
+   "value": 22,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_SCROLLLOCK": {
+   "value": 71,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_SEMICOLON": {
+   "value": 51,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_SLASH": {
+   "value": 56,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_SPACE": {
+   "value": 44,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_STOP": {
+   "value": 120,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_SYSRQ": {
+   "value": 70,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_T": {
+   "value": 23,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_TAB": {
+   "value": 43,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_U": {
+   "value": 24,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_UNDO": {
+   "value": 122,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_UP": {
+   "value": 82,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_V": {
+   "value": 25,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_VOLUMEDOWN": {
+   "value": 129,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_VOLUMEUP": {
+   "value": 128,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_W": {
+   "value": 26,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_X": {
+   "value": 27,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_Y": {
+   "value": 28,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_YEN": {
+   "value": 137,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_Z": {
+   "value": 29,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "KEY_ZENKAKUHANKAKU": {
+   "value": 148,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "LED_1": {
+   "value": 0,
+   "group": "gpc-scripting-led-constants"
+  },
+  "LED_2": {
+   "value": 1,
+   "group": "gpc-scripting-led-constants"
+  },
+  "LED_3": {
+   "value": 2,
+   "group": "gpc-scripting-led-constants"
+  },
+  "LED_4": {
+   "value": 3,
+   "group": "gpc-scripting-led-constants"
+  },
+  "LED_NONE": {
+   "value": -1,
+   "group": "gpc-scripting-led-constants"
+  },
+  "MOD_LALT": {
+   "value": 4,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "MOD_LCTRL": {
+   "value": 1,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "MOD_LGUI": {
+   "value": 8,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "MOD_LSHIFT": {
+   "value": 2,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "MOD_RALT": {
+   "value": 64,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "MOD_RCTRL": {
+   "value": 16,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "MOD_RGUI": {
+   "value": 128,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "MOD_RSHIFT": {
+   "value": 32,
+   "group": "gpc-scripting-keyboard-constants"
+  },
+  "NOT_USE": {
+   "value": 0,
+   "group": "gpc-scripting-misc-constants"
+  },
+  "OLED_BLACK": {
+   "value": 0,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_CIRCLE": {
+   "value": 128,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_CROSS": {
+   "value": 127,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_DOWN": {
+   "value": 132,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_FONT_LARGE": {
+   "value": 2,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_FONT_LARGE_HEIGHT": {
+   "value": 26,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_FONT_LARGE_WIDTH": {
+   "value": 16,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_FONT_MEDIUM": {
+   "value": 1,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_FONT_MEDIUM_HEIGHT": {
+   "value": 18,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_FONT_MEDIUM_WIDTH": {
+   "value": 11,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_FONT_SMALL": {
+   "value": 0,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_FONT_SMALL_HEIGHT": {
+   "value": 10,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_FONT_SMALL_WIDTH": {
+   "value": 7,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_HEIGHT": {
+   "value": 64,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_LEFT": {
+   "value": 133,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_MENU": {
+   "value": 136,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_RIGHT": {
+   "value": 134,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_SQUARE": {
+   "value": 129,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_TRIANGLE": {
+   "value": 130,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_UP": {
+   "value": 131,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_VIEW": {
+   "value": 135,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_WHITE": {
+   "value": 1,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "OLED_WIDTH": {
+   "value": 128,
+   "group": "gpc-scripting-oled-constants"
+  },
+  "PENDING_CONFIG": {
+   "value": 0,
+   "group": "provisional"
+  },
+  "PIO_AUTO": {
+   "value": 0,
+   "group": "gpc-scripting-pio-constants"
+  },
+  "PIO_NONE": {
+   "value": 0,
+   "group": "gpc-scripting-pio-constants"
+  },
+  "PIO_PS3": {
+   "value": 1,
+   "group": "gpc-scripting-pio-constants"
+  },
+  "PIO_PS4": {
+   "value": 4,
+   "group": "gpc-scripting-pio-constants"
+  },
+  "PIO_PS5": {
+   "value": 7,
+   "group": "gpc-scripting-pio-constants"
+  },
+  "PIO_SWITCH": {
+   "value": 6,
+   "group": "gpc-scripting-pio-constants"
+  },
+  "PIO_WII": {
+   "value": 3,
+   "group": "gpc-scripting-pio-constants"
+  },
+  "PIO_XB1": {
+   "value": 5,
+   "group": "gpc-scripting-pio-constants"
+  },
+  "PIO_XB360": {
+   "value": 2,
+   "group": "gpc-scripting-pio-constants"
+  },
+  "POLAR_ANGLE": {
+   "value": 1,
+   "group": "gpc-scripting-polar-constants"
+  },
+  "POLAR_GHOST": {
+   "value": 6,
+   "group": "zl:polar-and-extended-analog-selectors"
+  },
+  "POLAR_LS": {
+   "value": 4,
+   "group": "gpc-scripting-polar-constants"
+  },
+  "POLAR_LX": {
+   "value": 46,
+   "group": "gpc-scripting-polar-constants"
+  },
+  "POLAR_LY": {
+   "value": 47,
+   "group": "gpc-scripting-polar-constants"
+  },
+  "POLAR_RADIUS": {
+   "value": 0,
+   "group": "gpc-scripting-polar-constants"
+  },
+  "POLAR_RS": {
+   "value": 2,
+   "group": "gpc-scripting-polar-constants"
+  },
+  "POLAR_RX": {
+   "value": 44,
+   "group": "gpc-scripting-polar-constants"
+  },
+  "POLAR_RY": {
+   "value": 45,
+   "group": "gpc-scripting-polar-constants"
+  },
+  "PS4T_P1": {
+   "value": 1,
+   "group": "gpc-scripting-core-controller-functions"
+  },
+  "PS4T_P1X": {
+   "value": 2,
+   "group": "gpc-scripting-core-controller-functions"
+  },
+  "PS4T_P1Y": {
+   "value": 3,
+   "group": "gpc-scripting-core-controller-functions"
+  },
+  "PS4T_P2": {
+   "value": 16,
+   "group": "gpc-scripting-core-controller-functions"
+  },
+  "PS4T_P2X": {
+   "value": 32,
+   "group": "gpc-scripting-core-controller-functions"
+  },
+  "PS4T_P2Y": {
+   "value": 48,
+   "group": "gpc-scripting-core-controller-functions"
+  },
+  "PS4_BLUE": {
+   "value": 0,
+   "group": "gpc-scripting-led-constants"
+  },
+  "PS4_GREEN": {
+   "value": 2,
+   "group": "gpc-scripting-led-constants"
+  },
+  "PS4_RED": {
+   "value": 1,
+   "group": "gpc-scripting-led-constants"
+  },
+  "PS5_ADT_CR": {
+   "value": 1,
+   "group": "PlayStation 5 constants"
+  },
+  "PS5_ADT_EF1": {
+   "value": 3,
+   "group": "provisional"
+  },
+  "PS5_ADT_EF2": {
+   "value": 4,
+   "group": "provisional"
+  },
+  "PS5_ADT_FORCE1": {
+   "value": 2,
+   "group": "PlayStation 5 constants"
+  },
+  "PS5_ADT_FORCE2": {
+   "value": 3,
+   "group": "PlayStation 5 constants"
+  },
+  "PS5_ADT_FREQ": {
+   "value": 9,
+   "group": "PlayStation 5 constants"
+  },
+  "PS5_ADT_MODE": {
+   "value": 0,
+   "group": "PlayStation 5 constants"
+  },
+  "PS5_ADT_NR": {
+   "value": 0,
+   "group": "PlayStation 5 constants"
+  },
+  "PS5_ADT_OFF": {
+   "value": 5,
+   "group": "PlayStation 5 constants"
+  },
+  "PS5_ADT_SR": {
+   "value": 2,
+   "group": "PlayStation 5 constants"
+  },
+  "PS5_ADT_START": {
+   "value": 1,
+   "group": "PlayStation 5 constants"
+  },
+  "PS5_ADT_STRENGTH_HIGH": {
+   "value": 6,
+   "group": "PlayStation 5 constants"
+  },
+  "PS5_ADT_STRENGTH_LOW": {
+   "value": 4,
+   "group": "PlayStation 5 constants"
+  },
+  "PS5_ADT_STRENGTH_MID": {
+   "value": 5,
+   "group": "PlayStation 5 constants"
+  },
+  "PS5_ADT_UNK1": {
+   "value": 7,
+   "group": "zl:ps5-adaptive-triggers"
+  },
+  "PS5_ADT_UNK2": {
+   "value": 8,
+   "group": "zl:ps5-adaptive-triggers"
+  },
+  "PS5_ADT_UNK3": {
+   "value": 10,
+   "group": "zl:ps5-adaptive-triggers"
+  },
+  "PS5_HAPTICS_L": {
+   "value": 26,
+   "group": "zl:provisional"
+  },
+  "PS5_HAPTICS_R": {
+   "value": 27,
+   "group": "zl:provisional"
+  },
+  "RUMBLE_A": {
+   "value": 0,
+   "group": "gpc-scripting-rumble-constants"
+  },
+  "RUMBLE_B": {
+   "value": 1,
+   "group": "gpc-scripting-rumble-constants"
+  },
+  "RUMBLE_LT": {
+   "value": 3,
+   "group": "gpc-scripting-rumble-constants"
+  },
+  "RUMBLE_RT": {
+   "value": 2,
+   "group": "gpc-scripting-rumble-constants"
+  },
+  "SPVAR_1": {
+   "value": -32768,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_10": {
+   "value": -32759,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_11": {
+   "value": -32758,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_12": {
+   "value": -32757,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_13": {
+   "value": -32756,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_14": {
+   "value": -32755,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_15": {
+   "value": -32754,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_16": {
+   "value": -32753,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_17": {
+   "value": -32752,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_18": {
+   "value": -32751,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_19": {
+   "value": -32750,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_2": {
+   "value": -32767,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_20": {
+   "value": -32749,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_21": {
+   "value": -32748,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_22": {
+   "value": -32747,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_23": {
+   "value": -32746,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_24": {
+   "value": -32745,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_25": {
+   "value": -32744,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_26": {
+   "value": -32743,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_27": {
+   "value": -32742,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_28": {
+   "value": -32741,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_29": {
+   "value": -32740,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_3": {
+   "value": -32766,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_30": {
+   "value": -32739,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_31": {
+   "value": -32738,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_32": {
+   "value": -32737,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_33": {
+   "value": -32736,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_34": {
+   "value": -32735,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_35": {
+   "value": -32734,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_36": {
+   "value": -32733,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_37": {
+   "value": -32732,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_38": {
+   "value": -32731,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_39": {
+   "value": -32730,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_4": {
+   "value": -32765,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_40": {
+   "value": -32729,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_41": {
+   "value": -32728,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_42": {
+   "value": -32727,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_43": {
+   "value": -32726,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_44": {
+   "value": -32725,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_45": {
+   "value": -32724,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_46": {
+   "value": -32723,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_47": {
+   "value": -32722,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_48": {
+   "value": -32721,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_49": {
+   "value": -32720,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_5": {
+   "value": -32764,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_50": {
+   "value": -32719,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_51": {
+   "value": -32718,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_52": {
+   "value": -32717,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_53": {
+   "value": -32716,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_54": {
+   "value": -32715,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_55": {
+   "value": -32714,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_56": {
+   "value": -32713,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_57": {
+   "value": -32712,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_58": {
+   "value": -32711,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_59": {
+   "value": -32710,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_6": {
+   "value": -32763,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_60": {
+   "value": -32709,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_61": {
+   "value": -32708,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_62": {
+   "value": -32707,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_63": {
+   "value": -32706,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_64": {
+   "value": -32705,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_7": {
+   "value": -32762,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_8": {
+   "value": -32761,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "SPVAR_9": {
+   "value": -32760,
+   "group": "gpc-scripting-memory-constants"
+  },
+  "TRUE": {
+   "value": 1,
+   "group": "gpc-scripting-misc-constants"
+  },
+  "ZENLINK_STATUS": {
+   "value": 2,
+   "group": "provisional"
+  }
+ },
+ "traces": [
+  "TRACE_1",
+  "TRACE_2",
+  "TRACE_3",
+  "TRACE_4",
+  "TRACE_5",
+  "TRACE_6"
+ ],
+ "families": [
+  {
+   "id": "xb1",
+   "identifiers": [
+    {
+     "name": "XB1_XBOX",
+     "index": 0,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_GUIDE",
+     "index": 0,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_VIEW",
+     "index": 1,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_MENU",
+     "index": 2,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_RB",
+     "index": 3,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_RT",
+     "index": 4,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "XB1_RS",
+     "index": 5,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_LB",
+     "index": 6,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_LT",
+     "index": 7,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "XB1_LS",
+     "index": 8,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_RX",
+     "index": 9,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "XB1_RY",
+     "index": 10,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "XB1_LX",
+     "index": 11,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "XB1_LY",
+     "index": 12,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "XB1_UP",
+     "index": 13,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_DOWN",
+     "index": 14,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_LEFT",
+     "index": 15,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_RIGHT",
+     "index": 16,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_Y",
+     "index": 17,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_B",
+     "index": 18,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_A",
+     "index": 19,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_X",
+     "index": 20,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_SHARE",
+     "index": 21,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_SYNC",
+     "index": 27,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_PR1",
+     "index": 34,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_PR2",
+     "index": 35,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_PL1",
+     "index": 36,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_PL2",
+     "index": 37,
+     "range": "0 | 100"
+    }
+   ]
+  },
+  {
+   "id": "xbx",
+   "identifiers": [
+    {
+     "name": "XB1_XBOX",
+     "index": 0,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_GUIDE",
+     "index": 0,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_VIEW",
+     "index": 1,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_MENU",
+     "index": 2,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_RB",
+     "index": 3,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_RT",
+     "index": 4,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "XB1_RS",
+     "index": 5,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_LB",
+     "index": 6,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_LT",
+     "index": 7,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "XB1_LS",
+     "index": 8,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_RX",
+     "index": 9,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "XB1_RY",
+     "index": 10,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "XB1_LX",
+     "index": 11,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "XB1_LY",
+     "index": 12,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "XB1_UP",
+     "index": 13,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_DOWN",
+     "index": 14,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_LEFT",
+     "index": 15,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_RIGHT",
+     "index": 16,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_Y",
+     "index": 17,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_B",
+     "index": 18,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_A",
+     "index": 19,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_X",
+     "index": 20,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_SHARE",
+     "index": 21,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_SYNC",
+     "index": 27,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_PR1",
+     "index": 34,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_PR2",
+     "index": 35,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_PL1",
+     "index": 36,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB1_PL2",
+     "index": 37,
+     "range": "0 | 100"
+    }
+   ]
+  },
+  {
+   "id": "xb360",
+   "identifiers": [
+    {
+     "name": "XB360_XBOX",
+     "index": 0,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB360_BACK",
+     "index": 1,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB360_START",
+     "index": 2,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB360_RB",
+     "index": 3,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB360_RT",
+     "index": 4,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "XB360_RS",
+     "index": 5,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB360_LB",
+     "index": 6,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB360_LT",
+     "index": 7,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "XB360_LS",
+     "index": 8,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB360_RX",
+     "index": 9,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "XB360_RY",
+     "index": 10,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "XB360_LX",
+     "index": 11,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "XB360_LY",
+     "index": 12,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "XB360_UP",
+     "index": 13,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB360_DOWN",
+     "index": 14,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB360_LEFT",
+     "index": 15,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB360_RIGHT",
+     "index": 16,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB360_Y",
+     "index": 17,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB360_B",
+     "index": 18,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB360_A",
+     "index": 19,
+     "range": "0 | 100"
+    },
+    {
+     "name": "XB360_X",
+     "index": 20,
+     "range": "0 | 100"
+    }
+   ]
+  },
+  {
+   "id": "ps3",
+   "identifiers": [
+    {
+     "name": "PS3_PS",
+     "index": 0,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS3_SELECT",
+     "index": 1,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS3_START",
+     "index": 2,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS3_R1",
+     "index": 3,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "PS3_R2",
+     "index": 4,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "PS3_R3",
+     "index": 5,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS3_L1",
+     "index": 6,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "PS3_L2",
+     "index": 7,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "PS3_LS",
+     "index": 8,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "PS3_RX",
+     "index": 9,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS3_RY",
+     "index": 10,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS3_LX",
+     "index": 11,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS3_LY",
+     "index": 12,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS3_UP",
+     "index": 13,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS3_DOWN",
+     "index": 14,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS3_LEFT",
+     "index": 15,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS3_RIGHT",
+     "index": 16,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS3_TRIANGLE",
+     "index": 17,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "PS3_CIRCLE",
+     "index": 18,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "PS3_CROSS",
+     "index": 19,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "PS3_SQUARE",
+     "index": 20,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "PS3_ACCX",
+     "index": 21,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS3_ACCY",
+     "index": 22,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS3_ACCZ",
+     "index": 23,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS3_GYRO",
+     "index": 24,
+     "range": "-100 ~ 100"
+    }
+   ]
+  },
+  {
+   "id": "ps4",
+   "identifiers": [
+    {
+     "name": "PS4_PS",
+     "index": 0,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_SHARE",
+     "index": 1,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_OPTIONS",
+     "index": 2,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_R1",
+     "index": 3,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_R2",
+     "index": 4,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "PS4_R3",
+     "index": 5,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_L1",
+     "index": 6,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_L2",
+     "index": 7,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "PS4_L3",
+     "index": 8,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_RX",
+     "index": 9,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS4_RY",
+     "index": 10,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS4_LX",
+     "index": 11,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS4_LY",
+     "index": 12,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS4_UP",
+     "index": 13,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_DOWN",
+     "index": 14,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_LEFT",
+     "index": 15,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_RIGHT",
+     "index": 16,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_TRIANGLE",
+     "index": 17,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_CIRCLE",
+     "index": 18,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_CROSS",
+     "index": 19,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_SQUARE",
+     "index": 20,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_ACCX",
+     "index": 21,
+     "range": "-25 ~ 25"
+    },
+    {
+     "name": "PS4_ACCY",
+     "index": 22,
+     "range": "-25 ~ 25"
+    },
+    {
+     "name": "PS4_ACCZ",
+     "index": 23,
+     "range": "-25 ~ 25"
+    },
+    {
+     "name": "PS4_GYROX",
+     "index": 24,
+     "range": "-25 ~ 25"
+    },
+    {
+     "name": "PS4_GYROY",
+     "index": 25,
+     "range": "-25 ~ 25"
+    },
+    {
+     "name": "PS4_GYROZ",
+     "index": 26,
+     "range": "-25 ~ 25"
+    },
+    {
+     "name": "PS4_TOUCH",
+     "index": 27,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_FINGER1X",
+     "index": 28,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS4_FINGER1Y",
+     "index": 29,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS4_FINGER1",
+     "index": 30,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS4_FINGER2X",
+     "index": 31,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS4_FINGER2Y",
+     "index": 32,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS4_FINGER2",
+     "index": 33,
+     "range": "0 | 100"
+    }
+   ]
+  },
+  {
+   "id": "ps5",
+   "identifiers": [
+    {
+     "name": "PS5_PS",
+     "index": 0,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_SHARE",
+     "index": 1,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_OPTIONS",
+     "index": 2,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_R1",
+     "index": 3,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_R2",
+     "index": 4,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "PS5_R3",
+     "index": 5,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_L1",
+     "index": 6,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_L2",
+     "index": 7,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "PS5_L3",
+     "index": 8,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_RX",
+     "index": 9,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS5_RY",
+     "index": 10,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS5_LX",
+     "index": 11,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS5_LY",
+     "index": 12,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS5_UP",
+     "index": 13,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_DOWN",
+     "index": 14,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_LEFT",
+     "index": 15,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_RIGHT",
+     "index": 16,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_TRIANGLE",
+     "index": 17,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_CIRCLE",
+     "index": 18,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_CROSS",
+     "index": 19,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_SQUARE",
+     "index": 20,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_ACCX",
+     "index": 21,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS5_ACCY",
+     "index": 22,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS5_ACCZ",
+     "index": 23,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS5_GYROX",
+     "index": 24,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS5_GYROY",
+     "index": 25,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS5_GYROZ",
+     "index": 26,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS5_TOUCH",
+     "index": 27,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_FINGER1X",
+     "index": 28,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS5_FINGER1Y",
+     "index": 29,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS5_FINGER1",
+     "index": 30,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_FINGER2X",
+     "index": 31,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS5_FINGER2Y",
+     "index": 32,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "PS5_FINGER2",
+     "index": 33,
+     "range": "0 | 100"
+    },
+    {
+     "name": "PS5_MUTE",
+     "index": 50,
+     "range": "0 | 100"
+    }
+   ]
+  },
+  {
+   "id": "swi",
+   "identifiers": [
+    {
+     "name": "SWI_HOME",
+     "index": 0,
+     "range": "0 | 100"
+    },
+    {
+     "name": "SWI_MINUS",
+     "index": 1,
+     "range": "0 | 100"
+    },
+    {
+     "name": "SWI_PLUS",
+     "index": 2,
+     "range": "0 | 100"
+    },
+    {
+     "name": "SWI_R",
+     "index": 3,
+     "range": "0 | 100"
+    },
+    {
+     "name": "SWI_ZR",
+     "index": 4,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "SWI_R3",
+     "index": 5,
+     "range": "0 | 100"
+    },
+    {
+     "name": "SWI_L",
+     "index": 6,
+     "range": "0 | 100"
+    },
+    {
+     "name": "SWI_ZL",
+     "index": 7,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "SWI_L3",
+     "index": 8,
+     "range": "0 | 100"
+    },
+    {
+     "name": "SWI_RX",
+     "index": 9,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "SWI_RY",
+     "index": 10,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "SWI_LX",
+     "index": 11,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "SWI_LY",
+     "index": 12,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "SWI_UP",
+     "index": 13,
+     "range": "0 | 100"
+    },
+    {
+     "name": "SWI_DOWN",
+     "index": 14,
+     "range": "0 | 100"
+    },
+    {
+     "name": "SWI_LEFT",
+     "index": 15,
+     "range": "0 | 100"
+    },
+    {
+     "name": "SWI_RIGHT",
+     "index": 16,
+     "range": "0 | 100"
+    },
+    {
+     "name": "SWI_X",
+     "index": 17,
+     "range": "0 | 100"
+    },
+    {
+     "name": "SWI_A",
+     "index": 18,
+     "range": "0 | 100"
+    },
+    {
+     "name": "SWI_B",
+     "index": 19,
+     "range": "0 | 100"
+    },
+    {
+     "name": "SWI_Y",
+     "index": 20,
+     "range": "0 | 100"
+    },
+    {
+     "name": "SWI_ACCX",
+     "index": 21,
+     "range": "-25 ~ 25"
+    },
+    {
+     "name": "SWI_ACCY",
+     "index": 22,
+     "range": "-25 ~ 25"
+    },
+    {
+     "name": "SWI_ACCZ",
+     "index": 23,
+     "range": "-25 ~ 25"
+    },
+    {
+     "name": "SWI_GYROX",
+     "index": 24,
+     "range": "-25 ~ 25"
+    },
+    {
+     "name": "SWI_GYROY",
+     "index": 25,
+     "range": "-25 ~ 25"
+    },
+    {
+     "name": "SWI_GYROZ",
+     "index": 26,
+     "range": "-25 ~ 25"
+    },
+    {
+     "name": "SWI_CAPTURE",
+     "index": 27,
+     "range": "0 | 100"
+    }
+   ]
+  },
+  {
+   "id": "wii",
+   "identifiers": [
+    {
+     "name": "WII_HOME",
+     "index": 0,
+     "range": "0 | 100"
+    },
+    {
+     "name": "WII_MINUS",
+     "index": 1,
+     "range": "0 | 100"
+    },
+    {
+     "name": "WII_PLUS",
+     "index": 2,
+     "range": "0 | 100"
+    },
+    {
+     "name": "WII_RT",
+     "index": 3,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "WII_ZR",
+     "index": 4,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "WII_ONE",
+     "index": 5,
+     "range": "0 | 100"
+    },
+    {
+     "name": "WII_R3",
+     "index": 5,
+     "range": "0 | 100"
+    },
+    {
+     "name": "WII_C",
+     "index": 6,
+     "range": "0 | 100"
+    },
+    {
+     "name": "WII_LT",
+     "index": 6,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "WII_Z",
+     "index": 7,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "WII_ZL",
+     "index": 7,
+     "range": "0 ~ 100"
+    },
+    {
+     "name": "WII_TWO",
+     "index": 8,
+     "range": "0 | 100"
+    },
+    {
+     "name": "WII_RX",
+     "index": 9,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "WII_RY",
+     "index": 10,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "WII_LX",
+     "index": 11,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "WII_LY",
+     "index": 12,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "WII_UP",
+     "index": 13,
+     "range": "0 | 100"
+    },
+    {
+     "name": "WII_DOWN",
+     "index": 14,
+     "range": "0 | 100"
+    },
+    {
+     "name": "WII_LEFT",
+     "index": 15,
+     "range": "0 | 100"
+    },
+    {
+     "name": "WII_RIGHT",
+     "index": 16,
+     "range": "0 | 100"
+    },
+    {
+     "name": "WII_X",
+     "index": 17,
+     "range": "0 | 100"
+    },
+    {
+     "name": "WII_B",
+     "index": 18,
+     "range": "0 | 100"
+    },
+    {
+     "name": "WII_A",
+     "index": 19,
+     "range": "0 | 100"
+    },
+    {
+     "name": "WII_Y",
+     "index": 20,
+     "range": "0 | 100"
+    },
+    {
+     "name": "WII_ACCX",
+     "index": 21,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "WII_ACCY",
+     "index": 22,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "WII_ACCZ",
+     "index": 23,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "WII_ACCNX",
+     "index": 25,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "WII_ACCNY",
+     "index": 26,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "WII_ACCNZ",
+     "index": 27,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "WII_IRX",
+     "index": 28,
+     "range": "-100 ~ 100"
+    },
+    {
+     "name": "WII_IRY",
+     "index": 29,
+     "range": "-100 ~ 100"
+    }
+   ]
+  },
+  {
+   "id": "g29",
+   "identifiers": [
+    {
+     "name": "G29_PS",
+     "index": 0,
+     "range": null
+    },
+    {
+     "name": "G29_SELECT",
+     "index": 1,
+     "range": null
+    },
+    {
+     "name": "G29_START",
+     "index": 2,
+     "range": null
+    },
+    {
+     "name": "G29_RPADDLE",
+     "index": 3,
+     "range": null
+    },
+    {
+     "name": "G29_R2",
+     "index": 4,
+     "range": null
+    },
+    {
+     "name": "G29_R3",
+     "index": 5,
+     "range": null
+    },
+    {
+     "name": "G29_LPADDLE",
+     "index": 6,
+     "range": null
+    },
+    {
+     "name": "G29_L2",
+     "index": 7,
+     "range": null
+    },
+    {
+     "name": "G29_L3",
+     "index": 8,
+     "range": null
+    },
+    {
+     "name": "G29_GAS",
+     "index": 9,
+     "range": null
+    },
+    {
+     "name": "G29_CLUTCH",
+     "index": 10,
+     "range": null
+    },
+    {
+     "name": "G29_STEERING",
+     "index": 11,
+     "range": null
+    },
+    {
+     "name": "G29_BRAKE",
+     "index": 12,
+     "range": null
+    },
+    {
+     "name": "G29_UP",
+     "index": 13,
+     "range": null
+    },
+    {
+     "name": "G29_DOWN",
+     "index": 14,
+     "range": null
+    },
+    {
+     "name": "G29_LEFT",
+     "index": 15,
+     "range": null
+    },
+    {
+     "name": "G29_RIGHT",
+     "index": 16,
+     "range": null
+    },
+    {
+     "name": "G29_TRIANGLE",
+     "index": 17,
+     "range": null
+    },
+    {
+     "name": "G29_CIRCLE",
+     "index": 18,
+     "range": null
+    },
+    {
+     "name": "G29_CROSS",
+     "index": 19,
+     "range": null
+    },
+    {
+     "name": "G29_SQUARE",
+     "index": 20,
+     "range": null
+    },
+    {
+     "name": "G29_SHIFT",
+     "index": 21,
+     "range": null
+    },
+    {
+     "name": "G29_UP_ARROW",
+     "index": 22,
+     "range": null
+    },
+    {
+     "name": "G29_DOWN_ARROW",
+     "index": 23,
+     "range": null
+    },
+    {
+     "name": "G29_DIAL_CCW",
+     "index": 24,
+     "range": null
+    },
+    {
+     "name": "G29_DIAL_CW",
+     "index": 25,
+     "range": null
+    },
+    {
+     "name": "G29_DIAL",
+     "index": 26,
+     "range": null
+    }
+   ]
+  },
+  {
+   "id": "g27",
+   "identifiers": [
+    {
+     "name": "G27_PS",
+     "index": 0,
+     "range": null
+    },
+    {
+     "name": "G27_SELECT",
+     "index": 1,
+     "range": null
+    },
+    {
+     "name": "G27_START",
+     "index": 2,
+     "range": null
+    },
+    {
+     "name": "G27_RPADDLE",
+     "index": 3,
+     "range": null
+    },
+    {
+     "name": "G27_R2",
+     "index": 4,
+     "range": null
+    },
+    {
+     "name": "G27_R3",
+     "index": 5,
+     "range": null
+    },
+    {
+     "name": "G27_LPADDLE",
+     "index": 6,
+     "range": null
+    },
+    {
+     "name": "G27_L2",
+     "index": 7,
+     "range": null
+    },
+    {
+     "name": "G27_L3",
+     "index": 8,
+     "range": null
+    },
+    {
+     "name": "G27_GAS",
+     "index": 9,
+     "range": null
+    },
+    {
+     "name": "G27_CLUTCH",
+     "index": 10,
+     "range": null
+    },
+    {
+     "name": "G27_STEERING",
+     "index": 11,
+     "range": null
+    },
+    {
+     "name": "G27_BRAKE",
+     "index": 12,
+     "range": null
+    },
+    {
+     "name": "G27_UP",
+     "index": 13,
+     "range": null
+    },
+    {
+     "name": "G27_DOWN",
+     "index": 14,
+     "range": null
+    },
+    {
+     "name": "G27_LEFT",
+     "index": 15,
+     "range": null
+    },
+    {
+     "name": "G27_RIGHT",
+     "index": 16,
+     "range": null
+    },
+    {
+     "name": "G27_TRIANGLE",
+     "index": 17,
+     "range": null
+    },
+    {
+     "name": "G27_CIRCLE",
+     "index": 18,
+     "range": null
+    },
+    {
+     "name": "G27_CROSS",
+     "index": 19,
+     "range": null
+    },
+    {
+     "name": "G27_SQUARE",
+     "index": 20,
+     "range": null
+    },
+    {
+     "name": "G27_SHIFT",
+     "index": 21,
+     "range": null
+    },
+    {
+     "name": "G27_L4",
+     "index": 22,
+     "range": null
+    },
+    {
+     "name": "G27_L5",
+     "index": 23,
+     "range": null
+    },
+    {
+     "name": "G27_R4",
+     "index": 24,
+     "range": null
+    },
+    {
+     "name": "G27_R5",
+     "index": 25,
+     "range": null
+    }
+   ]
+  },
+  {
+   "id": "g25",
+   "identifiers": [
+    {
+     "name": "G25_PS",
+     "index": 0,
+     "range": null
+    },
+    {
+     "name": "G25_SELECT",
+     "index": 1,
+     "range": null
+    },
+    {
+     "name": "G25_START",
+     "index": 2,
+     "range": null
+    },
+    {
+     "name": "G25_RPADDLE",
+     "index": 3,
+     "range": null
+    },
+    {
+     "name": "G25_R2",
+     "index": 4,
+     "range": null
+    },
+    {
+     "name": "G25_R3",
+     "index": 5,
+     "range": null
+    },
+    {
+     "name": "G25_LPADDLE",
+     "index": 6,
+     "range": null
+    },
+    {
+     "name": "G25_L2",
+     "index": 7,
+     "range": null
+    },
+    {
+     "name": "G25_L3",
+     "index": 8,
+     "range": null
+    },
+    {
+     "name": "G25_GAS",
+     "index": 9,
+     "range": null
+    },
+    {
+     "name": "G25_CLUTCH",
+     "index": 10,
+     "range": null
+    },
+    {
+     "name": "G25_STEERING",
+     "index": 11,
+     "range": null
+    },
+    {
+     "name": "G25_BRAKE",
+     "index": 12,
+     "range": null
+    },
+    {
+     "name": "G25_UP",
+     "index": 13,
+     "range": null
+    },
+    {
+     "name": "G25_DOWN",
+     "index": 14,
+     "range": null
+    },
+    {
+     "name": "G25_LEFT",
+     "index": 15,
+     "range": null
+    },
+    {
+     "name": "G25_RIGHT",
+     "index": 16,
+     "range": null
+    },
+    {
+     "name": "G25_TRIANGLE",
+     "index": 17,
+     "range": null
+    },
+    {
+     "name": "G25_CIRCLE",
+     "index": 18,
+     "range": null
+    },
+    {
+     "name": "G25_CROSS",
+     "index": 19,
+     "range": null
+    },
+    {
+     "name": "G25_SQUARE",
+     "index": 20,
+     "range": null
+    },
+    {
+     "name": "G25_SHIFT",
+     "index": 21,
+     "range": null
+    }
+   ]
+  },
+  {
+   "id": "df",
+   "identifiers": [
+    {
+     "name": "DF_PS",
+     "index": 0,
+     "range": null
+    },
+    {
+     "name": "DF_SELECT",
+     "index": 1,
+     "range": null
+    },
+    {
+     "name": "DF_START",
+     "index": 2,
+     "range": null
+    },
+    {
+     "name": "DF_RPADDLE",
+     "index": 3,
+     "range": null
+    },
+    {
+     "name": "DF_R2",
+     "index": 4,
+     "range": null
+    },
+    {
+     "name": "DF_R3",
+     "index": 5,
+     "range": null
+    },
+    {
+     "name": "DF_LPADDLE",
+     "index": 6,
+     "range": null
+    },
+    {
+     "name": "DF_L2",
+     "index": 7,
+     "range": null
+    },
+    {
+     "name": "DF_L3",
+     "index": 8,
+     "range": null
+    },
+    {
+     "name": "DF_GAS",
+     "index": 9,
+     "range": null
+    },
+    {
+     "name": "DF_CLUTCH",
+     "index": 10,
+     "range": null
+    },
+    {
+     "name": "DF_STEERING",
+     "index": 11,
+     "range": null
+    },
+    {
+     "name": "DF_BRAKE",
+     "index": 12,
+     "range": null
+    },
+    {
+     "name": "DF_UP",
+     "index": 13,
+     "range": null
+    },
+    {
+     "name": "DF_DOWN",
+     "index": 14,
+     "range": null
+    },
+    {
+     "name": "DF_LEFT",
+     "index": 15,
+     "range": null
+    },
+    {
+     "name": "DF_RIGHT",
+     "index": 16,
+     "range": null
+    },
+    {
+     "name": "DF_TRIANGLE",
+     "index": 17,
+     "range": null
+    },
+    {
+     "name": "DF_CIRCLE",
+     "index": 18,
+     "range": null
+    },
+    {
+     "name": "DF_CROSS",
+     "index": 19,
+     "range": null
+    },
+    {
+     "name": "DF_SQUARE",
+     "index": 20,
+     "range": null
+    }
+   ]
+  },
+  {
+   "id": "dfgt",
+   "identifiers": [
+    {
+     "name": "DFGT_PS",
+     "index": 0,
+     "range": null
+    },
+    {
+     "name": "DFGT_SELECT",
+     "index": 1,
+     "range": null
+    },
+    {
+     "name": "DFGT_START",
+     "index": 2,
+     "range": null
+    },
+    {
+     "name": "DFGT_RPADDLE",
+     "index": 3,
+     "range": null
+    },
+    {
+     "name": "DFGT_R2",
+     "index": 4,
+     "range": null
+    },
+    {
+     "name": "DFGT_R3",
+     "index": 5,
+     "range": null
+    },
+    {
+     "name": "DFGT_LPADDLE",
+     "index": 6,
+     "range": null
+    },
+    {
+     "name": "DFGT_L2",
+     "index": 7,
+     "range": null
+    },
+    {
+     "name": "DFGT_L3",
+     "index": 8,
+     "range": null
+    },
+    {
+     "name": "DFGT_GAS",
+     "index": 9,
+     "range": null
+    },
+    {
+     "name": "DFGT_CLUTCH",
+     "index": 10,
+     "range": null
+    },
+    {
+     "name": "DFGT_STEERING",
+     "index": 11,
+     "range": null
+    },
+    {
+     "name": "DFGT_BRAKE",
+     "index": 12,
+     "range": null
+    },
+    {
+     "name": "DFGT_UP",
+     "index": 13,
+     "range": null
+    },
+    {
+     "name": "DFGT_DOWN",
+     "index": 14,
+     "range": null
+    },
+    {
+     "name": "DFGT_LEFT",
+     "index": 15,
+     "range": null
+    },
+    {
+     "name": "DFGT_RIGHT",
+     "index": 16,
+     "range": null
+    },
+    {
+     "name": "DFGT_TRIANGLE",
+     "index": 17,
+     "range": null
+    },
+    {
+     "name": "DFGT_CIRCLE",
+     "index": 18,
+     "range": null
+    },
+    {
+     "name": "DFGT_CROSS",
+     "index": 19,
+     "range": null
+    },
+    {
+     "name": "DFGT_SQUARE",
+     "index": 20,
+     "range": null
+    },
+    {
+     "name": "DFGT_SHIFT",
+     "index": 21,
+     "range": null
+    },
+    {
+     "name": "DFGT_UP_ARROW",
+     "index": 22,
+     "range": null
+    },
+    {
+     "name": "DFGT_DOWN_ARROW",
+     "index": 23,
+     "range": null
+    },
+    {
+     "name": "DFGT_DIAL_CCW",
+     "index": 24,
+     "range": null
+    },
+    {
+     "name": "DFGT_DIAL_CW",
+     "index": 25,
+     "range": null
+    },
+    {
+     "name": "DFGT_DIAL",
+     "index": 26,
+     "range": null
+    }
+   ]
+  },
+  {
+   "id": "dfpro",
+   "identifiers": [
+    {
+     "name": "DFPRO_PS",
+     "index": 0,
+     "range": null
+    },
+    {
+     "name": "DFPRO_SELECT",
+     "index": 1,
+     "range": null
+    },
+    {
+     "name": "DFPRO_START",
+     "index": 2,
+     "range": null
+    },
+    {
+     "name": "DFPRO_RPADDLE",
+     "index": 3,
+     "range": null
+    },
+    {
+     "name": "DFPRO_R2",
+     "index": 4,
+     "range": null
+    },
+    {
+     "name": "DFPRO_R3",
+     "index": 5,
+     "range": null
+    },
+    {
+     "name": "DFPRO_LPADDLE",
+     "index": 6,
+     "range": null
+    },
+    {
+     "name": "DFPRO_L2",
+     "index": 7,
+     "range": null
+    },
+    {
+     "name": "DFPRO_L3",
+     "index": 8,
+     "range": null
+    },
+    {
+     "name": "DFPRO_GAS",
+     "index": 9,
+     "range": null
+    },
+    {
+     "name": "DFPRO_CLUTCH",
+     "index": 10,
+     "range": null
+    },
+    {
+     "name": "DFPRO_STEERING",
+     "index": 11,
+     "range": null
+    },
+    {
+     "name": "DFPRO_BRAKE",
+     "index": 12,
+     "range": null
+    },
+    {
+     "name": "DFPRO_UP",
+     "index": 13,
+     "range": null
+    },
+    {
+     "name": "DFPRO_DOWN",
+     "index": 14,
+     "range": null
+    },
+    {
+     "name": "DFPRO_LEFT",
+     "index": 15,
+     "range": null
+    },
+    {
+     "name": "DFPRO_RIGHT",
+     "index": 16,
+     "range": null
+    },
+    {
+     "name": "DFPRO_TRIANGLE",
+     "index": 17,
+     "range": null
+    },
+    {
+     "name": "DFPRO_CIRCLE",
+     "index": 18,
+     "range": null
+    },
+    {
+     "name": "DFPRO_CROSS",
+     "index": 19,
+     "range": null
+    },
+    {
+     "name": "DFPRO_SQUARE",
+     "index": 20,
+     "range": null
+    }
+   ]
+  }
+ ],
+ "functions": [
+  {
+   "name": "set_bit",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "variable (lvalue)"
+    },
+    {
+     "range_or_type": "0-15 (16-bit firmware) or 0-31 (32-bit firmware)"
+    }
+   ]
+  },
+  {
+   "name": "clear_bit",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "variable (lvalue)"
+    },
+    {
+     "range_or_type": "0-15 (16-bit firmware) or 0-31 (32-bit firmware)"
+    }
+   ]
+  },
+  {
+   "name": "test_bit",
+   "returns": {
+    "type": "bool"
+   },
+   "params": [
+    {
+     "range_or_type": "int expression"
+    },
+    {
+     "range_or_type": "0-15 (16-bit firmware) or 0-31 (32-bit firmware)"
+    }
+   ]
+  },
+  {
+   "name": "set_bits",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "variable (lvalue)"
+    },
+    {
+     "range_or_type": "int"
+    },
+    {
+     "range_or_type": "0-15 (16-bit firmware) or 0-31 (32-bit firmware)"
+    },
+    {
+     "range_or_type": "low-bit width mask (field width)"
+    }
+   ]
+  },
+  {
+   "name": "get_bits",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "int expression"
+    },
+    {
+     "range_or_type": "0-15 (16-bit firmware) or 0-31 (32-bit firmware)"
+    },
+    {
+     "range_or_type": "low-bit width mask (field width)"
+    }
+   ]
+  },
+  {
+   "name": "combo_run",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "combo identifier"
+    }
+   ]
+  },
+  {
+   "name": "combo_running",
+   "returns": {
+    "type": "bool"
+   },
+   "params": [
+    {
+     "range_or_type": "combo identifier"
+    }
+   ]
+  },
+  {
+   "name": "combo_stop",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "combo identifier"
+    }
+   ]
+  },
+  {
+   "name": "combo_restart",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "combo identifier"
+    }
+   ]
+  },
+  {
+   "name": "combo_suspend",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "combo identifier"
+    }
+   ]
+  },
+  {
+   "name": "combo_suspended",
+   "returns": {
+    "type": "bool"
+   },
+   "params": [
+    {
+     "range_or_type": "combo identifier"
+    }
+   ]
+  },
+  {
+   "name": "combo_current_step",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "combo identifier"
+    }
+   ]
+  },
+  {
+   "name": "combo_step_time_left",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "combo identifier"
+    }
+   ]
+  },
+  {
+   "name": "combo_stop_all",
+   "returns": {
+    "type": "void"
+   },
+   "params": []
+  },
+  {
+   "name": "combo_suspend_all",
+   "returns": {
+    "type": "void"
+   },
+   "params": []
+  },
+  {
+   "name": "combo_resume",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "combo identifier"
+    }
+   ]
+  },
+  {
+   "name": "combo_resume_all",
+   "returns": {
+    "type": "void"
+   },
+   "params": []
+  },
+  {
+   "name": "wait",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "ms (int; hard 0..VALUE_MAX, recommended 10..32767; AL-033)"
+    }
+   ]
+  },
+  {
+   "name": "call",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "combo identifier"
+    }
+   ]
+  },
+  {
+   "name": "abs",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "int"
+    }
+   ]
+  },
+  {
+   "name": "inv",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "int"
+    }
+   ]
+  },
+  {
+   "name": "pow",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "int"
+    },
+    {
+     "range_or_type": "int"
+    }
+   ]
+  },
+  {
+   "name": "isqrt",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "int"
+    }
+   ]
+  },
+  {
+   "name": "random",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "signed 32-bit in 32-bit mode"
+    },
+    {
+     "range_or_type": "signed 32-bit in 32-bit mode"
+    }
+   ]
+  },
+  {
+   "name": "clamp",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "int"
+    },
+    {
+     "range_or_type": "int"
+    },
+    {
+     "range_or_type": "int"
+    }
+   ]
+  },
+  {
+   "name": "min",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "int"
+    },
+    {
+     "range_or_type": "int"
+    }
+   ]
+  },
+  {
+   "name": "max",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "int"
+    },
+    {
+     "range_or_type": "int"
+    }
+   ]
+  },
+  {
+   "name": "get_rtime",
+   "returns": {
+    "type": "int"
+   },
+   "params": []
+  },
+  {
+   "name": "get_slot",
+   "returns": {
+    "type": "int"
+   },
+   "params": []
+  },
+  {
+   "name": "load_slot",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "0..8; 0 unloads the current slot"
+    }
+   ]
+  },
+  {
+   "name": "get_ctrlbutton",
+   "returns": {
+    "type": "int"
+   },
+   "params": []
+  },
+  {
+   "name": "vm_tctrl",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "-9..30"
+    }
+   ]
+  },
+  {
+   "name": "set_polar",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "POLAR_RS | POLAR_LS | POLAR_GHOST"
+    },
+    {
+     "range_or_type": "0-359"
+    },
+    {
+     "range_or_type": "0..32767 (ZL); -32768..32767 (Z)"
+    }
+   ]
+  },
+  {
+   "name": "get_polar",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "POLAR_LS | POLAR_RS | POLAR_GHOST"
+    },
+    {
+     "range_or_type": "POLAR_ANGLE(1) | POLAR_RADIUS(0)"
+    }
+   ]
+  },
+  {
+   "name": "get_ipolar",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "POLAR_LS | POLAR_RS | POLAR_GHOST"
+    },
+    {
+     "range_or_type": "POLAR_ANGLE | POLAR_RADIUS"
+    }
+   ]
+  },
+  {
+   "name": "set_polar2",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "POLAR_RS | POLAR_LS | POLAR_GHOST"
+    },
+    {
+     "range_or_type": "0..359, anticlockwise"
+    },
+    {
+     "range_or_type": "0..15000"
+    }
+   ]
+  },
+  {
+   "name": "set_rgb",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "0-255"
+    },
+    {
+     "range_or_type": "0-255"
+    },
+    {
+     "range_or_type": "0-255"
+    }
+   ]
+  },
+  {
+   "name": "set_hsb",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "0..360 (360 = 0)"
+    },
+    {
+     "range_or_type": "0-100"
+    },
+    {
+     "range_or_type": "0-100"
+    }
+   ]
+  },
+  {
+   "name": "get_info",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "PENDING_CONFIG | ACTIVE_CONFIG | ZENLINK_STATUS (1 connected, 3 + PS5 link; CL:24:62)"
+    }
+   ]
+  },
+  {
+   "name": "pixel_oled",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "0..127"
+    },
+    {
+     "range_or_type": "0..63"
+    },
+    {
+     "range_or_type": "0 (OLED_BLACK) | 1 (OLED_WHITE)"
+    }
+   ]
+  },
+  {
+   "name": "line_oled",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "0..127"
+    },
+    {
+     "range_or_type": "0..63"
+    },
+    {
+     "range_or_type": "0..127"
+    },
+    {
+     "range_or_type": "0..63"
+    },
+    {
+     "range_or_type": "1..127"
+    },
+    {
+     "range_or_type": "0 (OLED_BLACK) | 1 (OLED_WHITE)"
+    }
+   ]
+  },
+  {
+   "name": "rect_oled",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "0..127"
+    },
+    {
+     "range_or_type": "0..63"
+    },
+    {
+     "range_or_type": "1..128 (x+w <= 128)"
+    },
+    {
+     "range_or_type": "1..64"
+    },
+    {
+     "range_or_type": "0|1"
+    },
+    {
+     "range_or_type": "0 (OLED_BLACK) | 1 (OLED_WHITE)"
+    }
+   ]
+  },
+  {
+   "name": "circle_oled",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "0..127"
+    },
+    {
+     "range_or_type": "0..63"
+    },
+    {
+     "range_or_type": "1..63"
+    },
+    {
+     "range_or_type": "0|1"
+    },
+    {
+     "range_or_type": "0 (OLED_BLACK) | 1 (OLED_WHITE)"
+    }
+   ]
+  },
+  {
+   "name": "putc_oled",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "1..18"
+    },
+    {
+     "range_or_type": "32..136"
+    }
+   ]
+  },
+  {
+   "name": "puts_oled",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "0..127"
+    },
+    {
+     "range_or_type": "0..63"
+    },
+    {
+     "range_or_type": "OLED_FONT_SMALL(0)|MEDIUM(1)|LARGE(2)"
+    },
+    {
+     "range_or_type": "1..18"
+    },
+    {
+     "range_or_type": "0 (OLED_BLACK) | 1 (OLED_WHITE)"
+    }
+   ]
+  },
+  {
+   "name": "cls_oled",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "0|1"
+    }
+   ]
+  },
+  {
+   "name": "print",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "0..127"
+    },
+    {
+     "range_or_type": "0..63"
+    },
+    {
+     "range_or_type": "OLED_FONT_*"
+    },
+    {
+     "range_or_type": "0 (OLED_BLACK) | 1 (OLED_WHITE)"
+    },
+    {
+     "range_or_type": "addr(const string), a string-row address, or a string literal (Live >= 1.0.9, A-015)"
+    }
+   ]
+  },
+  {
+   "name": "printf",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "0..127"
+    },
+    {
+     "range_or_type": "0..63"
+    },
+    {
+     "range_or_type": "OLED_FONT_*"
+    },
+    {
+     "range_or_type": "0 (OLED_BLACK) | 1 (OLED_WHITE)"
+    },
+    {
+     "range_or_type": "data-section offset"
+    }
+   ]
+  },
+  {
+   "name": "get_console",
+   "returns": {
+    "type": "int"
+   },
+   "params": []
+  },
+  {
+   "name": "set_val",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "BUTTON_MIN..BUTTON_MAX_EXTENDED"
+    },
+    {
+     "range_or_type": "ZL: -100..100 (outside may warn); GPCLinux band per identifier, AL-026 (see recommended_range)"
+    }
+   ]
+  },
+  {
+   "name": "block_all_inputs",
+   "returns": {
+    "type": "void"
+   },
+   "params": []
+  },
+  {
+   "name": "ps4_authtimeout",
+   "returns": {
+    "type": "int"
+   },
+   "params": []
+  },
+  {
+   "name": "output_reconnection",
+   "returns": {
+    "type": "void"
+   },
+   "params": []
+  },
+  {
+   "name": "output_protocol",
+   "returns": {
+    "type": "unknown"
+   },
+   "params": [
+    {
+     "range_or_type": null
+    }
+   ]
+  },
+  {
+   "name": "get_led",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "LED_1..LED_4 (0-3)"
+    }
+   ]
+  },
+  {
+   "name": "get_rumble",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "RUMBLE_* | PS5_HAPTICS_L/R (26/27)"
+    }
+   ]
+  },
+  {
+   "name": "get_val",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "BUTTON_MIN..BUTTON_MAX_EXTENDED"
+    }
+   ]
+  },
+  {
+   "name": "get_lval",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "BUTTON_MIN..BUTTON_MAX"
+    }
+   ]
+  },
+  {
+   "name": "get_ptime",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "BUTTON_MIN..BUTTON_MAX"
+    }
+   ]
+  },
+  {
+   "name": "get_controller",
+   "returns": {
+    "type": "int"
+   },
+   "params": []
+  },
+  {
+   "name": "get_battery",
+   "returns": {
+    "type": "int"
+   },
+   "params": []
+  },
+  {
+   "name": "event_press",
+   "returns": {
+    "type": "bool"
+   },
+   "params": [
+    {
+     "range_or_type": "BUTTON_MIN..BUTTON_MAX"
+    }
+   ]
+  },
+  {
+   "name": "event_release",
+   "returns": {
+    "type": "bool"
+   },
+   "params": [
+    {
+     "range_or_type": "BUTTON_MIN..BUTTON_MAX"
+    }
+   ]
+  },
+  {
+   "name": "get_ival",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "BUTTON_MIN..BUTTON_MAX_EXTENDED"
+    }
+   ]
+  },
+  {
+   "name": "get_brtime",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "BUTTON_MIN..BUTTON_MAX"
+    }
+   ]
+  },
+  {
+   "name": "swap",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "BUTTON_MIN..BUTTON_MAX"
+    },
+    {
+     "range_or_type": "BUTTON_MIN..BUTTON_MAX"
+    }
+   ]
+  },
+  {
+   "name": "block",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "BUTTON_MIN..BUTTON_MAX"
+    },
+    {
+     "range_or_type": "1..TIME_MAX (recommended 20..4000)"
+    }
+   ]
+  },
+  {
+   "name": "sensitivity",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "BUTTON_MIN..BUTTON_MAX"
+    },
+    {
+     "range_or_type": "0..100"
+    },
+    {
+     "range_or_type": "0..327 (percent)"
+    }
+   ]
+  },
+  {
+   "name": "deadzone",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "BUTTON_MIN..BUTTON_MAX"
+    },
+    {
+     "range_or_type": "BUTTON_MIN..BUTTON_MAX"
+    },
+    {
+     "range_or_type": "-100..101 or DZ_CIRCLE"
+    },
+    {
+     "range_or_type": "-100..100 (radius in circle mode)"
+    }
+   ]
+  },
+  {
+   "name": "stickize",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "PS4_LX/LY/RX/RY, POLAR_*, ANALOG_RX/RY/LX/LY, NOT_USE (not ANALOG_GHOSTX/Y)"
+    },
+    {
+     "range_or_type": "as identifier_x"
+    },
+    {
+     "range_or_type": "0..141 (141 maps circle toward square)"
+    }
+   ]
+  },
+  {
+   "name": "ps4_touchpad",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "PS4T_P1(1) P1X(2) P1Y(3) P2(16) P2X(32) P2Y(48)",
+     "const_only": true
+    }
+   ]
+  },
+  {
+   "name": "ps4_set_touchpad",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "-100..100"
+    },
+    {
+     "range_or_type": "-100..100"
+    }
+   ]
+  },
+  {
+   "name": "turn_off",
+   "returns": {
+    "type": "void"
+   },
+   "params": []
+  },
+  {
+   "name": "wiir_offscreen",
+   "returns": {
+    "type": "bool"
+   },
+   "params": []
+  },
+  {
+   "name": "wii_offscreen",
+   "returns": {
+    "type": "bool"
+   },
+   "params": []
+  },
+  {
+   "name": "get_adt",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "PS5_L2 | PS5_R2"
+    },
+    {
+     "range_or_type": "PS5_ADT_* field selector (0..10)"
+    }
+   ]
+  },
+  {
+   "name": "set_adt",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "PS5_L2 | PS5_R2"
+    },
+    {
+     "range_or_type": "PS5_ADT_* field selector (0..10)"
+    },
+    {
+     "range_or_type": "0-255"
+    }
+   ]
+  },
+  {
+   "name": "adt_off",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "PS5_R2 | PS5_L2 (optional)"
+    }
+   ]
+  },
+  {
+   "name": "adt_cmp",
+   "returns": {
+    "type": "bool"
+   },
+   "params": [
+    {
+     "range_or_type": "PS5_R2 | PS5_L2"
+    },
+    {
+     "range_or_type": "addr(const ps5adt record)"
+    }
+   ]
+  },
+  {
+   "name": "addr",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "const array / const string / image / ps5adt name"
+    }
+   ]
+  },
+  {
+   "name": "set_rumble",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "RUMBLE_MIN..RUMBLE_MAX (includes PS5_HAPTICS_L)"
+    },
+    {
+     "range_or_type": "0-100"
+    }
+   ]
+  },
+  {
+   "name": "block_rumble",
+   "returns": {
+    "type": "void"
+   },
+   "params": []
+  },
+  {
+   "name": "reset_rumble",
+   "returns": {
+    "type": "void"
+   },
+   "params": []
+  },
+  {
+   "name": "set_led",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "LED_1..LED_4 (0-3)"
+    },
+    {
+     "range_or_type": "0 off, 1 on, 2 blink fast, 3 blink slow"
+    }
+   ]
+  },
+  {
+   "name": "set_ledx",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "LED_1..LED_4, LED_NONE(-1) turns off all blinks"
+    },
+    {
+     "range_or_type": "LEDX_MIN..LEDX_MAX (A-024: provisional 0..255)"
+    }
+   ]
+  },
+  {
+   "name": "get_ledx",
+   "returns": {
+    "type": "bool"
+   },
+   "params": []
+  },
+  {
+   "name": "reset_leds",
+   "returns": {
+    "type": "void"
+   },
+   "params": []
+  },
+  {
+   "name": "get_ps4_lbar",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "0..7 (lightbar-channel constant)"
+    }
+   ]
+  },
+  {
+   "name": "set_ps4_lbar",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "0..255"
+    },
+    {
+     "range_or_type": "0..255"
+    },
+    {
+     "range_or_type": "0..255"
+    }
+   ]
+  },
+  {
+   "name": "get_keyboard",
+   "returns": {
+    "type": "bool"
+   },
+   "params": [
+    {
+     "range_or_type": "keyboard usage 4..251"
+    }
+   ]
+  },
+  {
+   "name": "get_modifiers",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "MOD_* mask 1..255"
+    }
+   ]
+  },
+  {
+   "name": "get_mk",
+   "returns": {
+    "type": "unknown"
+   },
+   "params": [
+    {
+     "range_or_type": "MK_GENERAL"
+    },
+    {
+     "range_or_type": "?"
+    },
+    {
+     "range_or_type": "X, Y or unused"
+    }
+   ]
+  },
+  {
+   "name": "set_mk",
+   "returns": {
+    "type": "unknown"
+   },
+   "params": [
+    {
+     "range_or_type": null
+    }
+   ]
+  },
+  {
+   "name": "dint8",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "byte offset into the data section"
+    }
+   ]
+  },
+  {
+   "name": "duint8",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "byte offset into the data section"
+    }
+   ]
+  },
+  {
+   "name": "dint16",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "byte offset into the data section"
+    }
+   ]
+  },
+  {
+   "name": "duint16",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "byte offset into the data section"
+    }
+   ]
+  },
+  {
+   "name": "dint32",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "byte offset into the data section"
+    }
+   ]
+  },
+  {
+   "name": "dbyte",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "byte offset into the data section"
+    }
+   ]
+  },
+  {
+   "name": "dchar",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "byte offset into the data section"
+    }
+   ]
+  },
+  {
+   "name": "dword",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "byte offset into the data section"
+    }
+   ]
+  },
+  {
+   "name": "get_pvar",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "SPVAR_1..SPVAR_64 (values -32768..-32705)"
+    },
+    {
+     "range_or_type": "int"
+    },
+    {
+     "range_or_type": "int"
+    },
+    {
+     "range_or_type": "int"
+    }
+   ]
+  },
+  {
+   "name": "set_pvar",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "SPVAR_1..SPVAR_64"
+    },
+    {
+     "range_or_type": "int"
+    }
+   ]
+  },
+  {
+   "name": "remap",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "input identifier"
+    },
+    {
+     "range_or_type": "output identifier"
+    }
+   ]
+  },
+  {
+   "name": "unmap",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "output identifier | ALL_REMAPS(-1)"
+    }
+   ]
+  },
+  {
+   "name": "adt_setx",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "PS5_R2 | PS5_L2"
+    },
+    {
+     "range_or_type": "addr(const ps5adt record)"
+    }
+   ]
+  },
+  {
+   "name": "get_bvar",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "0..1023"
+    }
+   ]
+  },
+  {
+   "name": "set_bvar",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "0..1023"
+    },
+    {
+     "range_or_type": "signed 16-bit, -32768..32767 (A-016)"
+    }
+   ]
+  },
+  {
+   "name": "save_eeprom",
+   "returns": {
+    "type": "void"
+   },
+   "params": []
+  },
+  {
+   "name": "set_remapper",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "BUTTON_MIN..BUTTON_MAX"
+    },
+    {
+     "range_or_type": "BUTTON_MIN..BUTTON_MAX"
+    }
+   ]
+  },
+  {
+   "name": "image_oled",
+   "returns": {
+    "type": "void"
+   },
+   "params": [
+    {
+     "range_or_type": "0..127"
+    },
+    {
+     "range_or_type": "0..63"
+    },
+    {
+     "range_or_type": "OLED_BLACK | OLED_WHITE"
+    },
+    {
+     "range_or_type": "TRUE | FALSE"
+    },
+    {
+     "range_or_type": "addr(const image)"
+    }
+   ]
+  },
+  {
+   "name": "sin",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "0..360 static; runtime angles wrap (negatives OK)"
+    }
+   ]
+  },
+  {
+   "name": "cos",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "0..360 static; runtime angles wrap"
+    }
+   ]
+  },
+  {
+   "name": "tan",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "0..360"
+    }
+   ]
+  },
+  {
+   "name": "asin",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "-10000..10000 (value x 10000)"
+    }
+   ]
+  },
+  {
+   "name": "acos",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "-10000..10000 (value x 10000)"
+    }
+   ]
+  },
+  {
+   "name": "atan2",
+   "returns": {
+    "type": "int"
+   },
+   "params": [
+    {
+     "range_or_type": "VALUE_MIN..VALUE_MAX (unscaled)"
+    },
+    {
+     "range_or_type": "VALUE_MIN..VALUE_MAX (unscaled)"
+    }
+   ]
+  }
+ ]
+}

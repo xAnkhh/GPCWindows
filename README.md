@@ -1,12 +1,16 @@
 # GPCWindows
 
+[![Download Here](docs/download.svg)](https://github.com/xAnkhh/GPCWindows/releases/download/v0.3.0-beta.1/GPCWindows-Setup-0.3.0-beta.1.exe "Download GPCWindows for Windows x64")
+
+Windows x64 | 0.3.0 Beta 1 | 3.86 MB web installer
+
 A free, open-source GPC editor and controller runtime for Windows x64. Write and check scripts, watch controller input and output, record inputs, and run scripts through a virtual Xbox 360 controller.
 
-**[Download the Windows testing release](https://github.com/xAnkhh/GPCWindows/releases/tag/v0.3.0-beta.1)** · [Report a problem](https://github.com/xAnkhh/GPCWindows/issues/new) · [MIT license](LICENSE)
+**[Release notes and checksum](https://github.com/xAnkhh/GPCWindows/releases/tag/v0.3.0-beta.1)** · [Report a problem](https://github.com/xAnkhh/GPCWindows/issues/new) · [MIT license](LICENSE)
 
 ## Install
 
-1. Download the setup EXE from the release page. Compare its SHA-256 against the published checksum using PowerShell `Get-FileHash .\GPCWindows-Setup-0.3.0-beta.1.exe`. The beta is unsigned. Do not disable Windows security protections.
+1. Click **Download Here** above to get the setup EXE. Compare its SHA-256 against the published checksum using PowerShell `Get-FileHash .\GPCWindows-Setup-0.3.0-beta.1.exe`. The beta is unsigned. Do not disable Windows security protections.
 2. Close older copies of GPCWindows and save your scripts. Run setup under your normal Windows account. It downloads about 275 MB from Python.org and PyPI and checks each archive. Allow 2 GB of free disk space. No separate Python installation is required.
 3. Virtual output requires [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0). If missing, review and install it separately from its publisher. The driver is archived and may require administrator approval and a restart. The editor can be used without controller output.
 4. Launch **GPCWindows Beta** from Start. Keep your scripts outside the installation folder. This beta installs separately from older builds but shares preferences. Only run one version at a time.

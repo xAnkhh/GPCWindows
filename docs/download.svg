@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="54" viewBox="0 0 252 54" role="img" aria-label="Download Here">
+  <rect width="252" height="54" rx="9" fill="#bd1534"/>
+  <path d="M32 15v16m-7-7 7 7 7-7M21 32v6h22v-6" fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="148" y="34" text-anchor="middle" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700">Download Here</text>
+</svg>
